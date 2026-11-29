@@ -78,18 +78,21 @@ All work and commits go on `claude/nhms-realiti-carousel`. Never commit personal
   elements keep the brand fonts, so always fill existing elements rather than adding new text.
 
 ## 4C. Export
-- `get-export-formats` for the design, then `export-design` as `jpg`, quality 90, all pages.
-- Download each page into `output/carousels/<YYYY-MM-DD>-<slug>/slide-NN.jpg` (curl the export URLs; they expire).
-- Make a contact sheet and look at it before scheduling:
-  `ffmpeg -i output/carousels/<id>/slide-%02d.jpg -vf "scale=360:-1,tile=3x2" -frames:v 1 /tmp/sheet.png`
+- `export-design` as `{"type":"jpg","quality":90,"width":1080,"height":1440}`, all pages.
+- The session **cannot download** from `export-download.canva.com` (agent proxy 403, confirmed 29 Nov 2026), so no JPGs
+  are committed and no ffmpeg contact sheet. Check the page thumbnails returned by `edit-design` instead (step 3C).
+- The export URLs are signed and expire within hours: go straight to 5C right after exporting.
+  If Metricool says "media URL not publicly accessible", export again and retry at once.
 - Record the Canva design id + edit link in `content/carousels/<id>.canva.json`
-  (`{"design_id": …, "edit_url": …, "source_reel": …, "slides": [text per slide]}`).
+  (`{"design_id": …, "edit_url": …, "source_reel": …, "metricool_uuid": …}`).
 
-## 5C. Commit, push, schedule
-- Same as section 5, except: media are the committed **JPG** URLs
-  `https://raw.githubusercontent.com/mny1408-eng/claude/<commit-sha>/output/carousels/<id>/slide-NN.jpg`,
-  time and providers come from the week plan's toggle, and **no Threads**.
-- Always `getScheduledPosts` for that date before creating; after a worker restart a create call may not have run.
+## 5C. Schedule
+- Same as section 5, except: `media` = the Canva export URLs in page order (Metricool copies them to
+  static.metricool.com), time is **7:00 AM MYT** on the carousel's day, `draft: true`, providers per the cadence note
+  above (FB + IG, + TikTok for Connection/Broad Value material), and **no Threads**.
+- Always `getScheduledPosts` for the whole month before creating (cap check + no duplicate); after a worker restart
+  a create call may not have run.
+- Commit the `.canva.json` records and this doc's changes to `claude/nhms-realiti-carousel`.
 
 ## 3. Turn each Reel into a carousel (content/carousels/<YYYY-MM-DD>-<slug>.json)
 - Keep 6–8 slides: `cover` (the Reel hook), `step`/`problem`/`diagram` slides for the script's points, and a `cta` slide with the plan's CTA keyword (NAK, MALAM, STRUCTURE…).
