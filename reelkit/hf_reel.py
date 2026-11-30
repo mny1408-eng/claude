@@ -345,7 +345,7 @@ def main(proj: Path, variant: str) -> None:
         for i in range(3):
             sfx.append((cta_t + 0.4 + 0.12 * i, "tick", 0.5))
     else:
-        html.append(f'<div id="cta" class="slot clip" data-start="{cta_t:.2f}" data-duration="{end - cta_t:.2f}" data-track-index="5" style="top:262px">'
+        html.append(f'<div id="cta" class="slot clip" data-start="{cta_t:.2f}" data-duration="{end - cta_t:.2f}" data-track-index="5" style="top:{cta.get("top", 262)}px">'
                     f'<div id="ctai" class="cta"><div class="big">{cta["big"]}</div><div class="sub">{cta["sub"]}</div><div class="hd">@coachnas.pharmacist</div></div></div>')
         js.append(f'tl.fromTo("#ctai", {{opacity:0, scale:0.85, y:30}}, {{opacity:1, scale:1, y:0, duration:0.45, ease:"back.out(1.4)"}}, {cta_t:.2f});')
         sfx.append((cta_t, "pop", 0.5))
