@@ -20,3 +20,11 @@ Standing rules for every video made with reelkit:
    - Check lighting per clip; correct exposure/white balance only where it is off (use `"grade"` in edit.json), leave good clips alone.
    - Hook header shows in the first ~5 s; subtitles as usual.
    - Then rule 1 (screenshots before render).
+10. **Safe zone, TikTok + IG Reels (Coach Nas, 1 Dec 2026).** Canvas 1080x1920. Keep clear:
+   - Top ~250 px (For You tab, search, LIVE, "Reels" title).
+   - Right ~150 px (profile, like, comment, save, share, sound disc).
+   - Bottom ~480 px (username, caption, sound, nav bar); a long caption or IG can rise into the 1440-1520 warning band.
+   - All important text, logo and the face sit inside the box x 60-930, y 250-1440.
+   - Subtitles: centre, y ~1150-1300, max 2 lines, never below 1440.
+   - Logo: top left, y ~280-350, never in the top 250.
+   - Check every screenshot with `python3 reelkit/safezone.py <frame.jpg>` (red = UI zones, green = safe box) and send that overlay with rule 1 screenshots.
