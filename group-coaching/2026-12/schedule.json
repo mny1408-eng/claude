@@ -8,16 +8,16 @@
   "hashtag": "#misifightobesiti",
   "coaches": [
     {
+      "name": "Husna",
+      "colour": "#E0408F"
+    },
+    {
       "name": "Nieda",
       "colour": "#7E3FC1"
     },
     {
       "name": "Nasri",
       "colour": "#2160D8"
-    },
-    {
-      "name": "Mimi",
-      "colour": "#3A9B3F"
     }
   ],
   "entries": [
@@ -26,7 +26,7 @@
       "dow": 3,
       "kind": "briefing",
       "topic": "Perkenalan Coach, Briefing Timbangan & Ukur Lilit Awal",
-      "coach": "Mimi",
+      "coach": "Husna",
       "bell": false,
       "scale": false,
       "label": "Perkenalan Coach + Timbang & Ukur Lilit"
@@ -62,7 +62,7 @@
       "kind": "topic",
       "day": 2,
       "topic": "The Power of 21 Days",
-      "coach": "Mimi",
+      "coach": "Husna",
       "bell": false
     },
     {
@@ -89,7 +89,7 @@
       "kind": "topic",
       "day": 5,
       "topic": "Cellular Nutrition",
-      "coach": "Mimi",
+      "coach": "Husna",
       "bell": false
     },
     {
@@ -129,7 +129,7 @@
       "kind": "topic",
       "day": 10,
       "topic": "Magic Number",
-      "coach": "Mimi",
+      "coach": "Husna",
       "bell": false
     },
     {
@@ -156,7 +156,7 @@
       "kind": "topic",
       "day": 13,
       "topic": "IBC",
-      "coach": "Mimi",
+      "coach": "Husna",
       "bell": true
     },
     {
@@ -196,7 +196,7 @@
       "kind": "topic",
       "day": 18,
       "topic": "Macro & Micro",
-      "coach": "Mimi",
+      "coach": "Husna",
       "bell": false
     },
     {
@@ -235,7 +235,7 @@
       "dow": 0,
       "kind": "wrapup",
       "topic": "Misteri Lemak",
-      "coach": "Mimi"
+      "coach": "Husna"
     },
     {
       "date": "2026-12-29",

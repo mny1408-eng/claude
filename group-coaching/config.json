@@ -7,12 +7,12 @@
   "day1": 6,
   "runDays": 21,
 
-  "rotationAnchor": { "month": "2026-11", "generalStart": "Nieda" },
+  "rotationAnchor": { "month": "2026-12", "generalStart": "Husna" },
 
   "coaches": [
+    { "name": "Husna", "colour": "#E0408F" },
     { "name": "Nieda", "colour": "#7E3FC1" },
-    { "name": "Nasri", "colour": "#2160D8" },
-    { "name": "Mimi", "colour": "#3A9B3F" }
+    { "name": "Nasri", "colour": "#2160D8" }
   ],
 
   "briefing": [
