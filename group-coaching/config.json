@@ -1,23 +1,24 @@
 {
   "team": "Misi Fight Obesiti",
   "programme": "Group Coaching",
-  "hashtag": "#misifightobesiti",
+  "hashtags": ["#misifightobesiti", "#kurusfitonlinecoaching"],
+  "logo": "brand/kfoc-logo.png",
 
   "briefingStartDay": 3,
   "day1": 6,
   "runDays": 21,
 
-  "rotationAnchor": { "month": "2026-10", "coach": "Nieda" },
+  "rotationAnchor": { "month": "2026-12", "generalStart": "Husna" },
 
   "coaches": [
-    { "name": "Nieda", "colour": "#7E3FC1" },
     { "name": "Husna", "colour": "#E0408F" },
-    { "name": "Normy", "colour": "#E8730C" },
-    { "name": "Nasri", "colour": "#2160D8" },
-    { "name": "Adeline", "colour": "#0B9AA6" },
-    { "name": "Arif", "colour": "#8C1D3B" },
-    { "name": "Mimi", "colour": "#3A9B3F" }
+    { "name": "Nieda", "colour": "#7E3FC1" },
+    { "name": "Nasri", "colour": "#2160D8" }
   ],
+
+  "leave": {
+    "Nasri": [["2026-12-02", "2026-12-06"]]
+  },
 
   "briefing": [
     "Perkenalan Coach, Briefing Timbangan & Ukur Lilit Awal",
@@ -34,8 +35,8 @@
     "Kepentingan Protein",
     "Magic Number",
     "Body Fat",
-    "IBC",
     "Kepentingan Fiber",
+    "IBC",
     "Glycemic Index",
     "Visceral Fat",
     "Macro & Micro",
