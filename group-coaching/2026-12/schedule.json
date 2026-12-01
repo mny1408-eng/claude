@@ -5,7 +5,10 @@
   "title": "KALENDAR TOPIK DISEMBER 2026",
   "team": "Misi Fight Obesiti",
   "programme": "Group Coaching",
-  "hashtag": "#misifightobesiti",
+  "hashtags": [
+    "#misifightobesiti",
+    "#kurusfitonlinecoaching"
+  ],
   "coaches": [
     {
       "name": "Husna",
@@ -253,6 +256,7 @@
     }
   ],
   "warnings": [
-    "Coach Nasri on leave 2026-12-05: swapped with Coach Husna (now 2026-12-05 → Husna, 2026-12-07 → Nasri)."
+    "Coach Nasri on leave 2026-12-05: swapped with Coach Husna (now 2026-12-05 → Husna, 2026-12-07 → Nasri).",
+    "Logo public/brand/kfoc-logo.png not found, so the calendar has no logo."
   ]
 }

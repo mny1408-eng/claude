@@ -1,7 +1,7 @@
 // Monthly group-coaching calendar, 4:5 (1080 × 1350). Team brand: Misi Fight Obesiti.
 // Data comes from scripts/kalendar.mjs (group-coaching/<YYYY-MM>/schedule.json) via --props.
 import React from "react";
-import { AbsoluteFill, continueRender, delayRender, staticFile } from "remotion";
+import { AbsoluteFill, Img, continueRender, delayRender, staticFile } from "remotion";
 import sample from "../../group-coaching/2026-10/schedule.json";
 
 // Poppins is bundled in public/fonts (OFL) so rendering never depends on Google Fonts being reachable.
@@ -30,7 +30,9 @@ export type KalendarProps = {
   title: string;
   team: string;
   programme: string;
-  hashtag: string;
+  hashtags?: string[];
+  hashtag?: string; // older schedules
+  logo?: string; // path under public/, e.g. brand/kfoc-logo.png
   year: number;
   monthIndex: number;
   coaches: { name: string; colour: string }[];
@@ -197,6 +199,12 @@ export const Kalendar: React.FC<KalendarProps> = (p) => {
           </div>
         </div>
         <div style={{ fontSize: 58, fontWeight: 800, lineHeight: 1.1, marginTop: 10, letterSpacing: -0.5 }}>{p.title}</div>
+        {p.logo && (
+          <Img
+            src={staticFile(p.logo)}
+            style={{ position: "absolute", right: 0, top: 108, height: 64, maxWidth: 320, objectFit: "contain", objectPosition: "right center" }}
+          />
+        )}
         {/* Legend */}
         <div style={{ display: "flex", gap: 28, marginTop: 18, fontSize: 17, fontWeight: 600, color: K.soft }}>
           <span style={{ display: "flex", alignItems: "center", gap: 8 }}>
@@ -246,7 +254,9 @@ export const Kalendar: React.FC<KalendarProps> = (p) => {
             ))}
           </div>
         )}
-        <div style={{ textAlign: "center", fontSize: 22, fontWeight: 700, color: K.accent, letterSpacing: 0.5 }}>{p.hashtag}</div>
+        <div style={{ textAlign: "center", fontSize: 22, fontWeight: 700, color: K.accent, letterSpacing: 0.5, wordSpacing: 18 }}>
+          {(p.hashtags ?? [p.hashtag]).join(" ")}
+        </div>
       </div>
     </AbsoluteFill>
   );

@@ -162,7 +162,9 @@ export function schedule(y, m) {
     title: `KALENDAR TOPIK ${BULAN[m - 1].toUpperCase()} ${y}`,
     team: config.team,
     programme: config.programme,
-    hashtag: config.hashtag,
+    hashtags: config.hashtags ?? [config.hashtag],
+    // Logo under public/; left out (with a warning) until the file is there.
+    ...(config.logo && fs.existsSync(path.join(ROOT, "public", config.logo)) && { logo: config.logo }),
     coaches: config.coaches,
     entries,
     warnings,
@@ -199,7 +201,7 @@ export function whatsapp(s, { coachee = false } = {}) {
       out.push(`Coach ${c.name}: ${dates.join(", ") || "–"}`);
     }
   }
-  out.push("", s.hashtag);
+  out.push("", s.hashtags.join(" "));
   return out.join("\n") + "\n";
 }
 
@@ -209,6 +211,7 @@ if (process.argv[1] === fileURLToPath(import.meta.url)) {
   const passthrough = dash < 0 ? [] : process.argv.slice(dash + 1);
   const [y, m] = parseMonth(args.find((a) => !a.startsWith("--")));
   const s = schedule(y, m);
+  if (config.logo && !s.logo) s.warnings.push(`Logo public/${config.logo} not found, so the calendar has no logo.`);
 
   const outDir = path.join(DIR, s.month);
   fs.mkdirSync(outDir, { recursive: true });
