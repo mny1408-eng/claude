@@ -45,7 +45,7 @@
       "dow": 5,
       "kind": "briefing",
       "topic": "Rules & Regulations + Timbang Sebelum Intake",
-      "coach": "Nasri",
+      "coach": "Husna",
       "bell": false,
       "scale": true,
       "label": "Rules & Regulations + Timbang Awal"
@@ -62,7 +62,7 @@
       "kind": "topic",
       "day": 2,
       "topic": "The Power of 21 Days",
-      "coach": "Husna",
+      "coach": "Nasri",
       "bell": false
     },
     {
@@ -252,5 +252,7 @@
       "coach": "Semua Coach"
     }
   ],
-  "warnings": []
+  "warnings": [
+    "Coach Nasri on leave 2026-12-05: swapped with Coach Husna (now 2026-12-05 → Husna, 2026-12-07 → Nasri)."
+  ]
 }

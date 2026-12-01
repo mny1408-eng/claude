@@ -112,6 +112,29 @@ function buildMonth(y, m, rot, openShift) {
     if (e.kind !== "close" && (ey !== y || em !== m)) warnings.push(`${e.date} (${e.topic ?? e.kind}) falls outside ${BULAN[m - 1]}.`);
   }
   const coached = entries.filter((e) => coaches.some((c) => c.name === e.coach));
+
+  // Leave / travel (config.leave: { Coach: [["from", "to"], ...] }): swap the slot with the
+  // nearest coach who is free on both dates and keeps "no two content days in a row".
+  const onLeave = (name, date) => (config.leave?.[name] ?? []).some(([from, to]) => date >= from && date <= to);
+  const noRepeats = () => coached.every((e, i) => i === 0 || e.coach !== coached[i - 1].coach);
+  const gap = (a, b) => Math.abs(Date.parse(a.date) - Date.parse(b.date));
+  for (const e of coached) {
+    if (!onLeave(e.coach, e.date)) continue;
+    const away = e.coach;
+    const options = coached.filter((o) => o !== e).sort((a, b) => gap(a, e) - gap(b, e) || a.date.localeCompare(b.date));
+    const swap = options.find((o) => {
+      if (o.coach === away || onLeave(o.coach, e.date) || onLeave(away, o.date)) return false;
+      [e.coach, o.coach] = [o.coach, e.coach];
+      if (noRepeats()) return true;
+      [e.coach, o.coach] = [o.coach, e.coach];
+      return false;
+    });
+    warnings.push(
+      swap
+        ? `Coach ${away} on leave ${e.date}: swapped with Coach ${e.coach} (now ${e.date} → ${e.coach}, ${swap.date} → ${away}).`
+        : `Coach ${away} is on leave ${e.date} and no swap was found. Assign this slot by hand.`,
+    );
+  }
   for (let i = 1; i < coached.length; i++)
     if (coached[i].coach === coached[i - 1].coach) warnings.push(`Coach ${coached[i].coach} has two content days in a row (${coached[i].date}).`);
 

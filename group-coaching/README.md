@@ -34,6 +34,7 @@ Edit `config.json` only:
 - **Topics**: `briefing`, `knowledge`, `wrapUp` (order = calendar order). `imageLabels` = shorter text for the image only.
 - **Coaches / colours**: `coaches` (`"main": true` = main coach). Adding or removing a coach changes the rotation from the anchor month on; when you do, set `rotationAnchor` to the current month and who should start.
 - **Dates**: `briefingStartDay`, `day1`, `runDays`.
+- **Leave / travel**: `leave`, e.g. `"Nasri": [["2026-12-02", "2026-12-06"]]`. A slot that falls on those dates is swapped with the nearest coach who is free on both dates, without creating two content days in a row. Each swap is listed under "CHECK BEFORE POSTING".
 
 ## Run locally
 ```
