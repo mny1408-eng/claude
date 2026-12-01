@@ -32,7 +32,7 @@ export type KalendarProps = {
   programme: string;
   hashtags?: string[];
   hashtag?: string; // older schedules
-  logo?: string; // path under public/, e.g. brand/kfoc-logo.png
+  logos?: string[]; // paths under public/, e.g. brand/kfoc-logo.png
   year: number;
   monthIndex: number;
   coaches: { name: string; colour: string }[];
@@ -119,8 +119,9 @@ const Cell: React.FC<{ date: Date; inMonth: boolean; e?: Entry; colourOf: (n: st
   const label =
     e?.kind === "timbang" ? "Timbang" : akhir ? "TIMBANG AKHIR" : rest ? "Tiada Topik" : e?.kind === "reminder" ? "Reminder Timbang Akhir" : e?.label ?? e?.topic;
   const long = (label?.length ?? 0) > 34;
-  const tight = height < 170; // 6-row months
-  const size = tight ? (long ? 12.5 : 15) : long ? 14 : 16;
+  const tight = height < 190; // 6-row months, or 5 rows under the logo header
+  const cramped = height < 160; // 6 rows under the logo header
+  const size = cramped ? (long ? 11.5 : 14) : tight ? (long ? 12.5 : 15) : long ? 14 : 16;
   return (
     <div
       style={{
@@ -181,7 +182,7 @@ export const Kalendar: React.FC<KalendarProps> = (p) => {
   for (let d = start; d <= end || days.length % 7 !== 0; d = new Date(d.getTime() + 86400000)) days.push(d);
   const rows = days.length / 7;
 
-  const HEADER = 214;
+  const HEADER = p.logos?.length ? 236 : 214;
   const WEEKDAYS = 38;
   const FOOTER = 120;
   const GAP = 7;
@@ -199,11 +200,12 @@ export const Kalendar: React.FC<KalendarProps> = (p) => {
           </div>
         </div>
         <div style={{ fontSize: 58, fontWeight: 800, lineHeight: 1.1, marginTop: 10, letterSpacing: -0.5 }}>{p.title}</div>
-        {p.logo && (
-          <Img
-            src={staticFile(p.logo)}
-            style={{ position: "absolute", right: 0, top: 108, height: 64, maxWidth: 320, objectFit: "contain", objectPosition: "right center" }}
-          />
+        {!!p.logos?.length && (
+          <div style={{ position: "absolute", right: 0, top: 104, height: 84, display: "flex", alignItems: "center", gap: 18 }}>
+            {p.logos.map((l) => (
+              <Img key={l} src={staticFile(l)} style={{ height: 84, maxWidth: 170, objectFit: "contain" }} />
+            ))}
+          </div>
         )}
         {/* Legend */}
         <div style={{ display: "flex", gap: 28, marginTop: 18, fontSize: 17, fontWeight: 600, color: K.soft }}>

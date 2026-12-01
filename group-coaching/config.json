@@ -2,7 +2,7 @@
   "team": "Misi Fight Obesiti",
   "programme": "Group Coaching",
   "hashtags": ["#misifightobesiti", "#kurusfitonlinecoaching"],
-  "logo": "brand/kfoc-logo.png",
+  "logos": ["brand/wdt-logo.png", "brand/kfoc-logo.png"],
 
   "briefingStartDay": 3,
   "day1": 6,

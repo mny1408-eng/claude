@@ -163,8 +163,8 @@ export function schedule(y, m) {
     team: config.team,
     programme: config.programme,
     hashtags: config.hashtags ?? [config.hashtag],
-    // Logo under public/; left out (with a warning) until the file is there.
-    ...(config.logo && fs.existsSync(path.join(ROOT, "public", config.logo)) && { logo: config.logo }),
+    // Logos under public/; a missing file is left out (with a warning).
+    logos: (config.logos ?? []).filter((l) => fs.existsSync(path.join(ROOT, "public", l))),
     coaches: config.coaches,
     entries,
     warnings,
@@ -211,7 +211,7 @@ if (process.argv[1] === fileURLToPath(import.meta.url)) {
   const passthrough = dash < 0 ? [] : process.argv.slice(dash + 1);
   const [y, m] = parseMonth(args.find((a) => !a.startsWith("--")));
   const s = schedule(y, m);
-  if (config.logo && !s.logo) s.warnings.push(`Logo public/${config.logo} not found, so the calendar has no logo.`);
+  for (const l of config.logos ?? []) if (!s.logos.includes(l)) s.warnings.push(`Logo public/${l} not found, so it is left off the calendar.`);
 
   const outDir = path.join(DIR, s.month);
   fs.mkdirSync(outDir, { recursive: true });

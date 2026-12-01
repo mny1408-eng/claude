@@ -9,6 +9,10 @@
     "#misifightobesiti",
     "#kurusfitonlinecoaching"
   ],
+  "logos": [
+    "brand/wdt-logo.png",
+    "brand/kfoc-logo.png"
+  ],
   "coaches": [
     {
       "name": "Husna",
@@ -256,7 +260,6 @@
     }
   ],
   "warnings": [
-    "Coach Nasri on leave 2026-12-05: swapped with Coach Husna (now 2026-12-05 → Husna, 2026-12-07 → Nasri).",
-    "Logo public/brand/kfoc-logo.png not found, so the calendar has no logo."
+    "Coach Nasri on leave 2026-12-05: swapped with Coach Husna (now 2026-12-05 → Husna, 2026-12-07 → Nasri)."
   ]
 }
