@@ -203,7 +203,7 @@ export const Kalendar: React.FC<KalendarProps> = (p) => {
         {!!p.logos?.length && (
           <div style={{ position: "absolute", right: 0, top: 104, height: 84, display: "flex", alignItems: "center", gap: 18 }}>
             {p.logos.map((l) => (
-              <Img key={l} src={staticFile(l)} style={{ height: 84, maxWidth: 170, objectFit: "contain" }} />
+              <Img key={l} src={staticFile(l)} style={{ height: 84, maxWidth: 150, objectFit: "contain" }} />
             ))}
           </div>
         )}
