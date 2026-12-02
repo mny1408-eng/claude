@@ -1,31 +1,52 @@
 <!doctype html>
 <!-- WhatsApp group icon: KFOC x WDT, Season N. Square 1080; WhatsApp crops to a circle,
-     so everything stays inside the central circle. Render: see group-coaching/README.md. -->
+     so everything sits inside the central circle. Season comes from ?season=N.
+     Render command: see group-coaching/README.md. -->
 <html><head><meta charset="utf-8"><style>
 @font-face{font-family:P;src:url(../../public/fonts/Poppins-600.woff2);font-weight:600}
+@font-face{font-family:P;src:url(../../public/fonts/Poppins-700.woff2);font-weight:700}
 @font-face{font-family:P;src:url(../../public/fonts/Poppins-800.woff2);font-weight:800}
-html,body{margin:0;width:1080px;height:1080px;background:#fff;font-family:P,sans-serif}
+html,body{margin:0;width:1080px;height:1080px;font-family:P,sans-serif}
 .wrap{position:relative;width:1080px;height:1080px;overflow:hidden;
-  background:radial-gradient(circle at 50% 42%,#ffffff 0,#ffffff 46%,#F7F3EA 70%,#EFE7D6 100%)}
-.ring{position:absolute;left:50%;top:50%;width:960px;height:960px;margin:-480px 0 0 -480px;border-radius:50%;
-  border:10px solid #C9A24A;box-sizing:border-box}
-.ring2{position:absolute;left:50%;top:50%;width:916px;height:916px;margin:-458px 0 0 -458px;border-radius:50%;
-  border:3px solid #E5D3A6;box-sizing:border-box}
-.logos{position:absolute;top:250px;left:0;right:0;display:flex;align-items:center;justify-content:center;gap:34px}
-.kfoc{height:300px}
-.wdt{width:300px}
-.x{font-weight:600;font-size:64px;color:#8A8A8A;line-height:1}
-.season{position:absolute;top:620px;left:0;right:0;text-align:center}
-.label{font-weight:600;font-size:40px;letter-spacing:18px;color:#1F1F1F;padding-left:18px}
-.num{font-weight:800;font-size:200px;line-height:.95;color:#D7141F;letter-spacing:-4px}
+  background:radial-gradient(circle at 50% 50%,#2a2a2a 0,#161616 70%,#0d0d0d 100%)}
+svg.band{position:absolute;inset:0}
+.disc{position:absolute;left:50%;top:50%;width:840px;height:840px;margin:-420px 0 0 -420px;border-radius:50%;
+  background:radial-gradient(circle at 50% 40%,#ffffff 0,#ffffff 60%,#F6F0E3 100%);
+  box-shadow:0 0 0 10px #C9A24A,0 0 0 16px #161616,0 0 0 20px #8C7034}
+.logos{position:absolute;top:118px;left:0;right:0;display:flex;align-items:center;justify-content:center;gap:26px}
+.kfoc{height:330px}
+.wdt{width:330px}
+.x{font-weight:600;font-size:70px;color:#9A9A9A;line-height:1}
+.season{position:absolute;top:468px;left:0;right:0;text-align:center}
+.label{display:inline-block;font-weight:700;font-size:38px;letter-spacing:16px;padding:6px 10px 6px 26px;
+  color:#fff;background:#141414;border-radius:8px}
+.num{font-weight:800;font-size:250px;line-height:.92;color:#D7141F;letter-spacing:-6px;margin-top:6px}
 </style></head><body><div class="wrap">
-<div class="ring"></div><div class="ring2"></div>
-<div class="logos">
-  <img class="kfoc" src="../../public/brand/kfoc-logo.png">
-  <div class="x">×</div>
-  <img class="wdt" src="../../public/brand/wdt-logo.png">
+<svg class="band" viewBox="0 0 1080 1080">
+  <defs>
+    <path id="top" d="M 80 540 A 460 460 0 0 1 1000 540"/>
+    <path id="bot" d="M 52 540 A 488 488 0 0 0 1028 540"/>
+  </defs>
+  <circle cx="540" cy="540" r="514" fill="none" stroke="#C9A24A" stroke-width="6"/>
+  <!-- WDT colours as thin rings just outside the white disc -->
+  <circle cx="540" cy="540" r="450" fill="none" stroke="#E30E1B" stroke-width="6"/>
+  <circle cx="540" cy="540" r="443" fill="none" stroke="#FFD500" stroke-width="6"/>
+  <text font-family="P" font-weight="700" font-size="40" letter-spacing="7" fill="#E6C77A">
+    <textPath href="#top" startOffset="50%" text-anchor="middle">KURUS FIT ONLINE COACHING</textPath>
+  </text>
+  <text font-family="P" font-weight="700" font-size="40" letter-spacing="7" fill="#E6C77A">
+    <textPath href="#bot" startOffset="50%" text-anchor="middle">#WEDOTRANSFORMATIONS</textPath>
+  </text>
+  <g fill="#E6C77A"><circle cx="58" cy="540" r="9"/><circle cx="1022" cy="540" r="9"/></g>
+</svg>
+<div class="disc">
+  <div class="logos">
+    <img class="kfoc" src="../../public/brand/kfoc-logo.png">
+    <div class="x">×</div>
+    <img class="wdt" src="../../public/brand/wdt-logo.png">
+  </div>
+  <div class="season"><div class="label">SEASON</div><div class="num" id="n">135</div></div>
 </div>
-<div class="season"><div class="label">SEASON</div><div class="num" id="n">135</div></div>
 </div>
 <script>const n=new URLSearchParams(location.search).get("season");if(n)document.getElementById("n").textContent=n;</script>
 </body></html>
