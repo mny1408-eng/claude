@@ -38,7 +38,7 @@ html, body { width:1080px; height:1920px; overflow:hidden; background:#000; font
 .end { top:1100px; left:60px; right:60px; align-items:center; text-align:center; }
 .endcard { background:var(--forest); color:var(--ivory); border-radius:30px; padding:26px 36px; border:5px solid var(--gold); box-shadow:0 16px 44px rgba(0,0,0,.4); }
 .endcard .e1 { font-size:58px; font-weight:900; } .endcard .e2 { margin-top:8px; font-size:34px; font-weight:700; color:var(--gold); }
-.handle { position:absolute; left:0; right:0; top:1590px; text-align:center; color:#fff; font-size:32px; font-weight:700; text-shadow:0 3px 10px rgba(0,0,0,.6); z-index:20; }
+.handle { position:absolute; left:60px; right:150px; top:1340px; text-align:center; color:#fff; font-size:32px; font-weight:700; text-shadow:0 3px 10px rgba(0,0,0,.6); z-index:20; }
 """
 
 # broll.json "style": "bold" - loud scroll-stopper: huge stroked headline, yellow block, red pill
@@ -59,6 +59,7 @@ BOLD_IG_CSS = BOLD_CSS + """
 .hook .h1 .hl { background:#C9A84C; color:#1C4A3E; box-shadow:8px 8px 0 #10241C; }
 .hook .h2 { background:#1C4A3E; color:#F9F6F0; border:4px solid #C9A84C; box-shadow:6px 6px 0 #10241C; }
 .beat.line { top:1150px; right:200px; }
+.hook { top:290px; left:70px; right:200px; }  /* safe zone rule 10 */
 .line .l1 { background:#1C4A3E; color:#F9F6F0; border-color:#C9A84C; font-size:60px; }
 .line .l1 .hl { background:#C9A84C; color:#1C4A3E; }
 """
