@@ -68,9 +68,14 @@ BOLD_IG_CSS = BOLD_CSS + """
 def cut(proj: Path, cfg: dict) -> float:
     ins, fc, t = [], "", 0.0
     for i, s in enumerate(cfg["segments"]):
-        ins += ["-ss", str(s["start"]), "-t", f"{s['dur']:.3f}", "-i", str(proj / s["file"])]
+        if s["file"].lower().endswith((".jpg", ".jpeg", ".png")):  # still photo: loop it, slow push-in
+            ins += ["-loop", "1", "-framerate", "30", "-t", f"{s['dur']:.3f}", "-i", str(proj / s["file"])]
+        else:
+            ins += ["-ss", str(s.get("start", 0)), "-t", f"{s['dur']:.3f}", "-i", str(proj / s["file"])]
         cr = f"crop={s['crop'][2]}:{s['crop'][3]}:{s['crop'][0]}:{s['crop'][1]}," if s.get("crop") else ""  # crop [x,y,w,h]: a closer framing of the same clip
-        fc += (f"[{i}:v]{cr}fps=30,scale={W}:{H}:force_original_aspect_ratio=increase,crop={W}:{H},setsar=1,format=yuv420p,"
+        zp = (f"scale={W*2}:{H*2},zoompan=z='1+0.06*on/{int(s['dur']*30)}':x='iw/2-iw/zoom/2':y='ih/2-ih/zoom/2':d=1:s={W}x{H}:fps=30,"
+              if s["file"].lower().endswith((".jpg", ".jpeg", ".png")) else "")
+        fc += (f"[{i}:v]{cr}fps=30,scale={W}:{H}:force_original_aspect_ratio=increase,crop={W}:{H},{zp}setsar=1,format=yuv420p,"
                f"trim=duration={s['dur']:.3f},setpts=PTS-STARTPTS[v{i}];")
         t += s["dur"]
     fc += "".join(f"[v{i}]" for i in range(len(cfg["segments"]))) + f"concat=n={len(cfg['segments'])}:v=1:a=0[v]"
