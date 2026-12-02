@@ -45,3 +45,11 @@ node scripts/kalendar.mjs 2026-12 --render   # + kalendar.png (coaches) + kalend
 Output: `group-coaching/<YYYY-MM>/`. Preview/tweak the design live: `npx remotion studio src/kalendar/index.tsx`.
 
 Poppins is bundled in `public/fonts/` (SIL Open Font License) so rendering doesn't depend on Google Fonts.
+
+## WhatsApp group icon (KFOC × WDT, Season N)
+`group-coaching/whatsapp/season-icon.html` → 1080 × 1080 PNG; WhatsApp crops it to a circle, and the design stays inside it.
+```
+chrome-headless-shell --no-sandbox --allow-file-access-from-files --hide-scrollbars --window-size=1080,1080 \
+  --virtual-time-budget=3000 --screenshot=$PWD/group-coaching/whatsapp/kfoc-x-wdt-season-136.png \
+  "file://$PWD/group-coaching/whatsapp/season-icon.html?season=136"
+```

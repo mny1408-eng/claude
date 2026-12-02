@@ -1,0 +1,31 @@
+<!doctype html>
+<!-- WhatsApp group icon: KFOC x WDT, Season N. Square 1080; WhatsApp crops to a circle,
+     so everything stays inside the central circle. Render: see group-coaching/README.md. -->
+<html><head><meta charset="utf-8"><style>
+@font-face{font-family:P;src:url(../../public/fonts/Poppins-600.woff2);font-weight:600}
+@font-face{font-family:P;src:url(../../public/fonts/Poppins-800.woff2);font-weight:800}
+html,body{margin:0;width:1080px;height:1080px;background:#fff;font-family:P,sans-serif}
+.wrap{position:relative;width:1080px;height:1080px;overflow:hidden;
+  background:radial-gradient(circle at 50% 42%,#ffffff 0,#ffffff 46%,#F7F3EA 70%,#EFE7D6 100%)}
+.ring{position:absolute;left:50%;top:50%;width:960px;height:960px;margin:-480px 0 0 -480px;border-radius:50%;
+  border:10px solid #C9A24A;box-sizing:border-box}
+.ring2{position:absolute;left:50%;top:50%;width:916px;height:916px;margin:-458px 0 0 -458px;border-radius:50%;
+  border:3px solid #E5D3A6;box-sizing:border-box}
+.logos{position:absolute;top:250px;left:0;right:0;display:flex;align-items:center;justify-content:center;gap:34px}
+.kfoc{height:300px}
+.wdt{width:300px}
+.x{font-weight:600;font-size:64px;color:#8A8A8A;line-height:1}
+.season{position:absolute;top:620px;left:0;right:0;text-align:center}
+.label{font-weight:600;font-size:40px;letter-spacing:18px;color:#1F1F1F;padding-left:18px}
+.num{font-weight:800;font-size:200px;line-height:.95;color:#D7141F;letter-spacing:-4px}
+</style></head><body><div class="wrap">
+<div class="ring"></div><div class="ring2"></div>
+<div class="logos">
+  <img class="kfoc" src="../../public/brand/kfoc-logo.png">
+  <div class="x">×</div>
+  <img class="wdt" src="../../public/brand/wdt-logo.png">
+</div>
+<div class="season"><div class="label">SEASON</div><div class="num" id="n">135</div></div>
+</div>
+<script>const n=new URLSearchParams(location.search).get("season");if(n)document.getElementById("n").textContent=n;</script>
+</body></html>
