@@ -11,7 +11,7 @@ Standing rules for every video made with reelkit:
 3. **Eyes on camera** where the move allows it (standing moves); floor moves pick the most active window.
 4. Workout story/reel: 10–15 s, 1.5–2 s per move, WDT logo + DAY n, no audio (Coach Nas adds music in IG).
 5. Herbalife branding does not need blurring on TikTok; recruitment/"DM BUILD" wording stays off TikTok.
-6. Coach Nas's own family (wall photo at home, his children's photos) does not need blurring. Blur only other people who have not agreed. His own staff ID card, lanyard and uniform do not need blurring either (1 Dec 2026: "orang dah tau saya pharmacist").
+6. Coach Nas's own family (wall photo at home, his children's photos) does not need blurring. Blur only other people who have not agreed. His own staff ID card, lanyard and uniform do not need blurring either (3 Dec 2026: "orang dah tau saya pharmacist").
 7. **No repetition except the hook.** Before building any reel, read the whole cut transcript and run `python3 reelkit/repeat_check.py <proj>`; cut every repeated line, false start or restart (e.g. "ramai orang… ramai ayah" keeps only "ramai ayah"). Only the hook may repeat on purpose.
 8. **Short Reel 9 Diamond (10 s, no voice):** `broll_story.py` with `"style": "bold_ig"` for IG (brand palette forest/gold/ivory, end line at y 1150 clear of IG caption + icons) and `"style": "bold"` for TikTok (black/yellow/pink). Hooks come from the Notion Hook Bank; mark them used there. One static clip: vary framing with per-segment `"crop"` so cuts don't look repeated. Move the hook down (`"top"`) when the face sits at the top of the frame.
 9. **Teleprompter batch (Coach Nas, 29 Nov 2026).** When a batch of recordings lands in Drive:
