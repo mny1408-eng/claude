@@ -8,6 +8,7 @@
 
 MP4 tak disimpan dalam git (saiz besar); dihantar dalam chat. QA: tr13_qa.jpg, ais_qa.jpg (frame 0.5s / 2s / 3s / akhir / 2.4 / 2.6).
 
-Hook: kotak #1C4A3E, teks #F9F6F0, gold #C9A84C, Poppins 800, box y 300–730, x 50–1030 (teks x ≥ 140), tunjuk t < 2.5s.
+Design v2 (7 Dis): panel ivory lama (y 0–760) diganti panel forest green #1C4A3E baru, teks ivory #F9F6F0, satu frasa gold #C9A84C, Poppins 800. Panel ikut pergerakan panel lama frame demi frame (panel.py), jadi hook lama tak muncul semula. Hook kekal selagi panel ada: 13kg ±12.2s, Aiskrim ±4.2s.
+Hook 13kg: "1 KG SEBULAN. GAGAL KE?" (gold: GAGAL). Aiskrim: "ANAK HULUR AISKRIM. SATU GIGIT KE TAK?" (gold: SATU GIGIT); 0–1.5s IMG_6805 dalam layout split bawah panel, zoom 100→105%.
 Encode: 1080x1920, 30fps, H.264 CRF 20 veryfast, AAC 192k, +faststart.
 Post manual IG, Trial ON. Bukan Metricool.
