@@ -10,6 +10,7 @@ Usage: hf_reel.py <proj> <ig|tt>   -> writes <proj>/hf-<variant>/index.html (+ a
   cta        {"at": phrase, "big": html, "sub": text, "hold": seconds after the talk}
   punch      phrases that get a quick punch-in
   emphasis   words (lower case, no punctuation) highlighted in the captions
+  css        optional extra CSS appended last (per-reel position overrides)
   simple     true for the TikTok Simple look: no progress bar (leave out transition/endcard in that spec)
 A phrase is matched against the words on the cut timeline; its first word's start is the time.
 """
@@ -396,6 +397,7 @@ def main(proj: Path, variant: str) -> None:
         f'<audio id="sfx{i}" class="clip" src="assets/{f}.wav" data-start="{max(0, t + F - PEAK[f]):.3f}" data-duration="{LEN[f]}" data-volume="{v}" data-track-index="{20 + i % 4}"></audio>'
         for i, (t, f, v) in enumerate(sorted(sfx)))
     css = BASE_CSS + (COMPACT_CSS if spec.get("compact", True) else "") + (TT_CSS if variant == "tt" else "") + (TT_BOLD_CSS if variant == "tt" and spec.get("tt_style") == "bold" else "")
+    css += spec.get("css", "")  # per-reel overrides, e.g. move the hook below a high face
     doc = f"""<!doctype html>
 <html lang="ms" data-resolution="portrait">
 <head><meta charset="UTF-8" /><meta name="viewport" content="width=1080, height=1920" />
