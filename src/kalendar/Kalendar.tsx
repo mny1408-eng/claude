@@ -1,7 +1,7 @@
 // Monthly group-coaching calendar, 4:5 (1080 × 1350). Team brand: Misi Fight Obesiti.
 // Data comes from scripts/kalendar.mjs (group-coaching/<YYYY-MM>/schedule.json) via --props.
 import React from "react";
-import { AbsoluteFill, continueRender, delayRender, staticFile } from "remotion";
+import { AbsoluteFill, Img, continueRender, delayRender, staticFile } from "remotion";
 import sample from "../../group-coaching/2026-10/schedule.json";
 
 // Poppins is bundled in public/fonts (OFL) so rendering never depends on Google Fonts being reachable.
@@ -30,10 +30,14 @@ export type KalendarProps = {
   title: string;
   team: string;
   programme: string;
-  hashtag: string;
+  hashtags?: string[];
+  hashtag?: string; // older schedules
+  logos?: string[]; // paths under public/, e.g. brand/kfoc-logo.png
   year: number;
   monthIndex: number;
   coaches: { name: string; colour: string }[];
+  coachee?: boolean; // coachee version: no coach names
+
   entries: Entry[];
 };
 export const KALENDAR_SAMPLE = sample as KalendarProps;
@@ -98,12 +102,13 @@ const CoachTag: React.FC<{ name: string; colour: string }> = ({ name, colour }) 
   </div>
 );
 
-const Cell: React.FC<{ date: Date; inMonth: boolean; e?: Entry; colourOf: (n: string) => string; height: number }> = ({
+const Cell: React.FC<{ date: Date; inMonth: boolean; e?: Entry; colourOf: (n: string) => string; height: number; names: boolean }> = ({
   date,
   inMonth,
   e,
   colourOf,
   height,
+  names,
 }) => {
   const rest = e?.kind === "rest" || (!e && date.getUTCDay() === 0 && inMonth);
   const akhir = e?.kind === "timbangAkhir";
@@ -114,8 +119,9 @@ const Cell: React.FC<{ date: Date; inMonth: boolean; e?: Entry; colourOf: (n: st
   const label =
     e?.kind === "timbang" ? "Timbang" : akhir ? "TIMBANG AKHIR" : rest ? "Tiada Topik" : e?.kind === "reminder" ? "Reminder Timbang Akhir" : e?.label ?? e?.topic;
   const long = (label?.length ?? 0) > 34;
-  const tight = height < 170; // 6-row months
-  const size = tight ? (long ? 12.5 : 15) : long ? 14 : 16;
+  const tight = height < 190; // 6-row months, or 5 rows under the logo header
+  const cramped = height < 160; // 6 rows under the logo header
+  const size = cramped ? (long ? 11.5 : 14) : tight ? (long ? 12.5 : 15) : long ? 14 : 16;
   return (
     <div
       style={{
@@ -157,7 +163,7 @@ const Cell: React.FC<{ date: Date; inMonth: boolean; e?: Entry; colourOf: (n: st
         </div>
       )}
       <div style={{ flex: 1, minHeight: 0 }} />
-      {e?.coach && (close ? <CoachTag name="Semua Coach" colour={K.ink} /> : <CoachTag name={e.coach} colour={colourOf(e.coach)} />)}
+      {names && e?.coach && (close ? <CoachTag name="Semua Coach" colour={K.ink} /> : <CoachTag name={e.coach} colour={colourOf(e.coach)} />)}
     </div>
   );
 };
@@ -176,7 +182,7 @@ export const Kalendar: React.FC<KalendarProps> = (p) => {
   for (let d = start; d <= end || days.length % 7 !== 0; d = new Date(d.getTime() + 86400000)) days.push(d);
   const rows = days.length / 7;
 
-  const HEADER = 214;
+  const HEADER = p.logos?.length ? 236 : 214;
   const WEEKDAYS = 38;
   const FOOTER = 120;
   const GAP = 7;
@@ -194,6 +200,13 @@ export const Kalendar: React.FC<KalendarProps> = (p) => {
           </div>
         </div>
         <div style={{ fontSize: 58, fontWeight: 800, lineHeight: 1.1, marginTop: 10, letterSpacing: -0.5 }}>{p.title}</div>
+        {!!p.logos?.length && (
+          <div style={{ position: "absolute", right: 0, top: 104, height: 84, display: "flex", alignItems: "center", gap: 18 }}>
+            {p.logos.map((l) => (
+              <Img key={l} src={staticFile(l)} style={{ height: 84, maxWidth: 150, objectFit: "contain" }} />
+            ))}
+          </div>
+        )}
         {/* Legend */}
         <div style={{ display: "flex", gap: 28, marginTop: 18, fontSize: 17, fontWeight: 600, color: K.soft }}>
           <span style={{ display: "flex", alignItems: "center", gap: 8 }}>
@@ -230,18 +243,22 @@ export const Kalendar: React.FC<KalendarProps> = (p) => {
         }}
       >
         {days.map((d) => (
-          <Cell key={isoOf(d)} date={d} inMonth={d.getUTCMonth() === p.monthIndex - 1} e={byDate.get(isoOf(d))} colourOf={colourOf} height={cellH} />
+          <Cell key={isoOf(d)} date={d} inMonth={d.getUTCMonth() === p.monthIndex - 1} e={byDate.get(isoOf(d))} colourOf={colourOf} height={cellH} names={!p.coachee} />
         ))}
       </div>
 
-      {/* Coach key + footer */}
+      {/* Coach key (coach version only) + footer */}
       <div style={{ position: "absolute", bottom: 34, left: PAD, right: PAD }}>
-        <div style={{ display: "flex", flexWrap: "wrap", gap: 8, justifyContent: "center" }}>
-          {p.coaches.map((c) => (
-            <CoachTag key={c.name} name={`Coach ${c.name}`} colour={c.colour} />
-          ))}
+        {!p.coachee && (
+          <div style={{ display: "flex", flexWrap: "wrap", gap: 8, justifyContent: "center", marginBottom: 16 }}>
+            {p.coaches.map((c) => (
+              <CoachTag key={c.name} name={`Coach ${c.name}`} colour={c.colour} />
+            ))}
+          </div>
+        )}
+        <div style={{ textAlign: "center", fontSize: 22, fontWeight: 700, color: K.accent, letterSpacing: 0.5, wordSpacing: 18 }}>
+          {(p.hashtags ?? [p.hashtag]).join(" ")}
         </div>
-        <div style={{ textAlign: "center", marginTop: 16, fontSize: 22, fontWeight: 700, color: K.accent, letterSpacing: 0.5 }}>{p.hashtag}</div>
       </div>
     </AbsoluteFill>
   );
