@@ -3,7 +3,7 @@
 | Slot | Fail | Status |
 |---|---|---|
 | Selasa 8 Dis 12:30 PM | TR-08-12-13kg-ig.mp4 + TR-08-12-13kg-ig-cover.jpg | ✅ Rendered |
-| Khamis 10 Dis 12:30 PM | TR-10-12-Gerak20-ig.mp4 | 🟡 Belum: hanya raw IMG_8706/8707/8740 (tiada suara) |
+| Khamis 10 Dis 12:30 PM | TR-10-12-Gerak20-ig.mp4 + TR-10-12-Gerak20-ig-cover.jpg | ✅ Rendered 8 Dis dari raw: 8706 0–5s (anak) → 8740 24–28s (office) → 8707 2–6s, 37–41s → 8706 50–53s; 20.1s; audio ambient raw; hook 0–2.5s + 3 label |
 | Sabtu 12 Dis 12:30 PM | TR-12-12-Aiskrim-ig.mp4 + TR-12-12-Aiskrim-ig-cover.jpg | ✅ Rendered |
 
 MP4 tak disimpan dalam git (saiz besar); dihantar dalam chat. QA: tr13_qa.jpg, ais_qa.jpg (frame 0.5s / 2s / 3s / akhir / 2.4 / 2.6).
