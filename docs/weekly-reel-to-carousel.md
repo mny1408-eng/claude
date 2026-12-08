@@ -90,6 +90,8 @@ All work and commits go on `claude/nhms-realiti-carousel`. Never commit personal
 - Same as section 5, except: `media` = the Canva export URLs in page order (Metricool copies them to
   static.metricool.com), time is **7:00 AM MYT** on the carousel's day, `draft: true`, providers per the cadence note
   above (FB + IG, + TikTok for Connection/Broad Value material), and **no Threads**.
+- TikTok: always set `tiktokData.autoAddMusic: true` (Nasri, 8 Dec 2026). TikTok picks the track itself.
+  IG/FB photo carousels stay silent: the API can't add music to them (IG audio is for Reels only). Nasri chose to keep it that way.
 - Always `getScheduledPosts` for the whole month before creating (cap check + no duplicate); after a worker restart
   a create call may not have run.
 - Commit the `.canva.json` records and this doc's changes to `claude/nhms-realiti-carousel`.
