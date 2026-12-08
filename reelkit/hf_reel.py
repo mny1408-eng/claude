@@ -355,7 +355,7 @@ def main(proj: Path, variant: str) -> None:
     def fill(text: str) -> str:
         text = re.sub(r"\{dur:([^|}]+)\|([^}]+)\}", lambda m: f"{at(m.group(2)) - at(m.group(1)):.2f}", text)  # {dur:a|b} = time(b) - time(a)
         return re.sub(r"\{@([^}]+)\}", lambda m: f"{at(m.group(1)):.2f}", text)
-    for c in spec.get("custom", []):
+    for c in spec.get(f"custom_{variant}", spec.get("custom", [])):  # custom_tt lets TikTok use its own overlay palette
         html.append(fill(c["html"]))
         js.append(fill(c["js"]))
         for ph, name, vol in c.get("sfx", []):
