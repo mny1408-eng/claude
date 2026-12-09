@@ -3,7 +3,8 @@
 edit.json: {"takes": [{"file": "x.mp4", "words": "work/rt_x.json", "upto": 5.4 (optional cut-off), "from": 0 (optional)}],
             "grade": {"brightness": 0.0, "contrast": 1.0, "saturation": 1.0} (optional),
             "blur": [x, y, w, h] (optional, hides e.g. a shirt logo), "fixes": {"wrong word": "right word"}}
-            a take may carry "nocut": [[from, to]] (source seconds) where quiet speech must not be cut as silence
+            a take may carry "nocut": [[from, to]] (source seconds) where quiet speech must not be cut as silence,
+            "drop": [[from, to]] (source seconds) to remove stutters / restarts, and "gap" / "pad" to tighten pauses
 Edges come from real speech (silencedetect), silences inside a take of 0.35 s or more are cut to 0.1 s pads.
 Writes <proj>/work/talk.mp4 and <proj>/work/words.json ([start, end, text] on the cut timeline).
 """
@@ -30,8 +31,9 @@ def onset(wav: Path, a: float, db: float = -26) -> float:
     return a
 
 
-def speech_spans(a: float, b: float, sil: list[tuple[float, float]], keep=()) -> list[tuple[float, float]]:
+def speech_spans(a: float, b: float, sil: list[tuple[float, float]], keep=(), gap: float = None, pad: float = None) -> list[tuple[float, float]]:
     """Speech inside [a, b] with long silences removed; edges trimmed to speech."""
+    GAP_, PAD_ = gap or GAP, pad or PAD
     spans, cur = [], a
     for s, e in sil:
         if e <= a or s >= b or any(s < k1 and e > k0 for k0, k1 in keep):
@@ -43,9 +45,9 @@ def speech_spans(a: float, b: float, sil: list[tuple[float, float]], keep=()) ->
         if e >= b - 0.3:  # trailing silence: end at speech
             b = s + 0.08
             break
-        if e - s >= GAP:
-            spans.append((cur, s + PAD))
-            cur = e - PAD
+        if e - s >= GAP_:
+            spans.append((cur, s + PAD_))
+            cur = e - PAD_
     spans.append((cur, b))
     return [(round(x, 3), round(y, 3)) for x, y in spans if y - x > 0.05]
 
@@ -64,7 +66,18 @@ def main(proj: Path) -> None:
         b = min(dur, tk.get("upto", ws[-1][2] + (0.6 if last else 0.25)))
         # real start: first 100 ms window louder than -26 dB (car/room noise sits around -30 to -35 dB)
         a = max(a, onset(wav, a, tk.get("onset_db", -26)) - 0.1)  # onset_db: lower it (e.g. -36) for a soft-spoken start
-        spans = speech_spans(a, b, silences(wav, dur, tk.get("sil_db", -32)), tk.get("nocut", ()))  # sil_db: raise (e.g. -26) for a noisy room/car
+        spans = speech_spans(a, b, silences(wav, dur, tk.get("sil_db", -32)), tk.get("nocut", ()), tk.get("gap"), tk.get("pad"))  # sil_db: raise (e.g. -26) for a noisy room/car
+        for d0, d1 in tk.get("drop", ()):  # drop: [[from, to]] source seconds to remove (stutters, false starts inside a take)
+            kept = []
+            for x, y in spans:
+                if y <= d0 or x >= d1:
+                    kept.append((x, y))
+                    continue
+                if d0 - x > 0.05:
+                    kept.append((x, d0))
+                if y - d1 > 0.05:
+                    kept.append((d1, y))
+            spans = kept
         if last:  # let the last word ring out
             spans[-1] = (spans[-1][0], min(dur, spans[-1][1] + 0.3))
         offs, tt = [], t
@@ -74,6 +87,8 @@ def main(proj: Path) -> None:
             tt += e - s
         for w in ws:
             if w[1] >= b or w[2] <= tk.get("from", 0.0) + 0.05:
+                continue
+            if any(d0 <= (w[1] + w[2]) / 2 < d1 for d0, d1 in tk.get("drop", ())):
                 continue
             txt = w[0]
             for f, r in fixes.items():
