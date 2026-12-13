@@ -28,3 +28,5 @@ Standing rules for every video made with reelkit:
    - Subtitles: centre, y ~1150-1300, max 2 lines, never below 1440.
    - Logo: top left, y ~280-350, never in the top 250.
    - Check every screenshot with `python3 reelkit/safezone.py <frame.jpg>` (red = UI zones, green = safe box) and send that overlay with rule 1 screenshots.
+
+- Reserved B-roll: IMG_1420 (spilled drink at home, 12 Dec) is kept for a future reel on fathers looking after active small children. Do not use it elsewhere (Coach Nas, 13 Dec 2026).
