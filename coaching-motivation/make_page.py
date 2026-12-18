@@ -11,7 +11,7 @@ for d in days:
     d['img']='data:image/jpeg;base64,'+base64.b64encode(buf.getvalue()).decode()
     src = d.get("by") or ("James Clear, Atomic Habits" if DIR=="." and d['day']==1 else "James Clear")
     qline='' if src=='Coach Nas' else f'\n\n"{d["quote"]}" ({src})'
-    d['caption']=f"Daily reminder 😃\n{d['intro']}\n\n{d['body']}\n\n👉 Tindakan hari ini: {d['action']}\n\nReply 💪 kalau awak dah buat ea.\n- Coach Nas{qline}\n\n{HT}"
+    d['caption']=f"Daily reminder 😃\n{d['intro']}\n\n{d['body']}\n\n👉 action hari ini: {d['action']}\n\nReply 💪 kalau awak dah buat.\n- Coach Nas{qline}\n\n{HT}"
 html=open('page_template.html').read().replace('/*DATA*/[]',json.dumps(days,ensure_ascii=False))
 open('index.html','w').write(html)
 print(len(html))

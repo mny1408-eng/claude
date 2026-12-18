@@ -7,9 +7,9 @@ Day 1. Kenapa awak mula?
 
 Hari ni Ahad, tiada topik, tapi ini Day 1 kita. Sebelum mula, jelaskan dulu sebab awak nak berubah. Bila hari susah datang, sebab tu yang akan pegang awak.
 
-👉 Tindakan hari ini: Tulis sebab awak join program ni dalam satu ayat, dan simpan sebagai wallpaper atau nota telefon.
+👉 action hari ini: Tulis sebab awak join program ni dalam satu ayat, dan simpan sebagai wallpaper atau nota telefon.
 
-Reply 💪 kalau awak dah buat ea.
+Reply 💪 kalau awak dah buat.
 - Coach Nas
 
 "When you know what you want, and you want it bad enough, you will find a way to get it." (Jim Rohn)
@@ -23,9 +23,9 @@ Bukan matlamat baru. Gaya hidup baru.
 
 Ramai mula program dengan target berat. Tak salah. Tapi yang betul-betul ubah hasil ialah cara kita hidup setiap hari, bukan nombor yang kita tulis.
 
-👉 Tindakan hari ini: Pilih satu rutin kecil yang awak nak jadikan sebahagian gaya hidup, bukan sekadar 21 hari.
+👉 action hari ini: Pilih satu rutin kecil yang awak nak jadikan sebahagian gaya hidup, bukan sekadar 21 hari.
 
-Reply 💪 kalau awak dah buat ea.
+Reply 💪 kalau awak dah buat.
 - Coach Nas
 
 "New goals don't deliver new results. New lifestyles do." (James Clear)
@@ -39,9 +39,9 @@ Siapa yang pegang hari awak?
 
 Bila tak ada perancangan, kita makan apa yang ada depan mata. Ambil dua minit pagi ni untuk tentukan sendiri, sebelum hari yang tentukan untuk awak.
 
-👉 Tindakan hari ini: Pagi ni, tentukan waktu dan apa yang awak akan makan untuk tengah hari.
+👉 action hari ini: Pagi ni, tentukan waktu dan apa yang awak akan makan untuk tengah hari.
 
-Reply 💪 kalau awak dah buat ea.
+Reply 💪 kalau awak dah buat.
 - Coach Nas
 
 "Either you run the day or the day runs you." (Jim Rohn)
@@ -55,9 +55,9 @@ Botol kosong petang nanti = misi selesai.
 
 Hari ni topik air. Cara mudah: jadikan botol air macam checklist. Bila nampak paras air turun ikut masa, rasa macam menang sikit setiap kali.
 
-👉 Tindakan hari ini: Tanda masa pada botol air awak (contoh 10 pagi, 1 petang, 4 petang) dan cuba ikut.
+👉 action hari ini: Tanda masa pada botol air awak (contoh 10 pagi, 1 petang, 4 petang) dan cuba ikut.
 
-Reply 💪 kalau awak dah buat ea.
+Reply 💪 kalau awak dah buat.
 - Coach Nas
 
 #wedotransformations #kurusfitonlinecoaching #misifightobesiti
@@ -69,9 +69,9 @@ Badan yang dijaga, minda pun lebih tenang.
 
 Kita selalu fokus pada nombor timbang. Tapi jaga badan juga bermaksud cukup tidur, cukup gerak dan makan teratur. Semua tu bantu kita kekal konsisten.
 
-👉 Tindakan hari ini: Pilih satu perkara untuk badan hari ni: tidur lebih awal, jalan 10 minit, atau makan ikut waktu.
+👉 action hari ini: Pilih satu perkara untuk badan hari ni: tidur lebih awal, jalan 10 minit, atau makan ikut waktu.
 
-Reply 💪 kalau awak dah buat ea.
+Reply 💪 kalau awak dah buat.
 - Coach Nas
 
 "Your body needs to be a good support system for the mind and the spirit." (Jim Rohn)
@@ -85,9 +85,9 @@ Sarapan ringkas pun boleh tersusun.
 
 Hari ni topik sarapan. Ramai rasa sarapan sihat kena leceh. Sebenarnya cukup ada beberapa pilihan mudah yang awak ulang setiap minggu.
 
-👉 Tindakan hari ini: Sediakan dua pilihan sarapan mudah untuk minggu depan supaya awak tak perlu fikir setiap pagi.
+👉 action hari ini: Sediakan dua pilihan sarapan mudah untuk minggu depan supaya awak tak perlu fikir setiap pagi.
 
-Reply 💪 kalau awak dah buat ea.
+Reply 💪 kalau awak dah buat.
 - Coach Nas
 
 #wedotransformations #kurusfitonlinecoaching #misifightobesiti
@@ -99,9 +99,9 @@ Takut nak timbang? Itu normal.
 
 Ramai rasa berdebar untuk timbang minggu pertama. Tak apa. Bila kita mula bertindak, rasa takut tu akan mengecil. Nombor ni cuma permulaan cerita awak.
 
-👉 Tindakan hari ini: Timbang ikut arahan group dan hantar pada coach. Lepas tu, buat satu perkara baik untuk badan hari ni.
+👉 action hari ini: Timbang ikut arahan group dan hantar pada coach. Lepas tu, buat satu perkara baik untuk badan hari ni.
 
-Reply 💪 kalau awak dah buat ea.
+Reply 💪 kalau awak dah buat.
 - Coach Nas
 
 "Fear of failure is higher when you're not working on the problem." (James Clear)
@@ -115,9 +115,9 @@ Ahad ni, isi semula tenaga.
 
 Seminggu pertama dah lepas. Hari ni tiada topik, jadi rehat betul-betul. Tapi sebelum tidur, sediakan sedikit untuk esok supaya Isnin mula dengan lancar.
 
-👉 Tindakan hari ini: Tidur lebih awal malam ni dan sediakan bekal atau bahan untuk hari Isnin.
+👉 action hari ini: Tidur lebih awal malam ni dan sediakan bekal atau bahan untuk hari Isnin.
 
-Reply 💪 kalau awak dah buat ea.
+Reply 💪 kalau awak dah buat.
 - Coach Nas
 
 #wedotransformations #kurusfitonlinecoaching #misifightobesiti
@@ -129,9 +129,9 @@ Minggu kedua lebih mencabar? Bagus.
 
 Minggu kedua biasanya lebih susah sebab semangat awal dah mula turun. Itu normal. Yang penting kita jadi lebih bersedia, bukan tunggu keadaan jadi mudah.
 
-👉 Tindakan hari ini: Kenal pasti satu cabaran minggu lepas dan tulis satu cara awak akan hadapinya minggu ni.
+👉 action hari ini: Kenal pasti satu cabaran minggu lepas dan tulis satu cara awak akan hadapinya minggu ni.
 
-Reply 💪 kalau awak dah buat ea.
+Reply 💪 kalau awak dah buat.
 - Coach Nas
 
 "Don't wish it were easier, wish you were better." (Jim Rohn)
@@ -145,9 +145,9 @@ Mereka nampak hari ini je.
 
 Kadang-kadang ada yang komen, "Diet lagi?" atau "Tak payah la susah-susah." Senyum je. Mereka nampak awak hari ni, tapi awak tahu apa yang sedang awak bina.
 
-👉 Tindakan hari ini: Kalau ada komen yang buat awak down, tulis balik satu sebab kenapa awak teruskan.
+👉 action hari ini: Kalau ada komen yang buat awak down, tulis balik satu sebab kenapa awak teruskan.
 
-Reply 💪 kalau awak dah buat ea.
+Reply 💪 kalau awak dah buat.
 - Coach Nas
 
 "People usually judge you based on where you are at currently, not what you could become eventually." (James Clear)
@@ -161,9 +161,9 @@ Tukar cara fikir, baru tabiat ikut.
 
 Kita boleh ada pelan makan yang paling bagus. Tapi kalau dalam hati masih percaya "saya memang tak boleh", susah nak kekal. Jom semak apa yang kita percaya tentang diri sendiri.
 
-👉 Tindakan hari ini: Tulis satu kepercayaan lama tentang diri awak, dan tulis versi baru yang lebih membina.
+👉 action hari ini: Tulis satu kepercayaan lama tentang diri awak, dan tulis versi baru yang lebih membina.
 
-Reply 💪 kalau awak dah buat ea.
+Reply 💪 kalau awak dah buat.
 - Coach Nas
 
 "It's hard to change your habits if you never change the underlying beliefs that led to your past behavior." (James Clear)
@@ -177,9 +177,9 @@ Rasa penat? Mula dengan yang awak paling suka.
 
 Hari ke-12 biasanya mula rasa penat. Tak perlu paksa semua sekali gus. Mula dengan yang awak suka, dan biar momentum tu bawa habit yang lain.
 
-👉 Tindakan hari ini: Antara semua habit dalam program, buat dulu yang awak paling suka hari ni.
+👉 action hari ini: Antara semua habit dalam program, buat dulu yang awak paling suka hari ni.
 
-Reply 💪 kalau awak dah buat ea.
+Reply 💪 kalau awak dah buat.
 - Coach Nas
 
 "Start with the thing you are most motivated to do." (James Clear)
@@ -189,13 +189,13 @@ Reply 💪 kalau awak dah buat ea.
 ## Day 13 (2026-12-18) · Hujung minggu
 
 Daily reminder 😃
-Jumaat bukan lesen untuk longgar.
+Jumaat ni jangan jadikan lesen utk longgar ye 😅
 
-Musim cuti sekolah dan kenduri dah mula. Tak salah nak enjoy, tapi pergi dengan pelan. Bila dah rancang awal, kita lebih tenang dan tak rasa bersalah.
+Weekend ni mesti ada kenduri, jalan-jalan, makan luar. Takpe nak enjoy, tapi pergi dgn plan siap2. Bila dah plan awal, lagi tenang & x rasa bersalah lepas tu 😃
 
-👉 Tindakan hari ini: Senaraikan aktiviti hujung minggu ni (kenduri, jalan-jalan, makan luar) dan rancang satu strategi untuk setiap satu.
+👉 action hari ini: Senaraikan aktiviti weekend ni (kenduri, outing, makan luar) & fikir satu strategi utk setiap satu 🫶🏻
 
-Reply 💪 kalau awak dah buat ea.
+Reply 💪 kalau awak dah buat.
 - Coach Nas
 
 #wedotransformations #kurusfitonlinecoaching #misifightobesiti
@@ -203,13 +203,13 @@ Reply 💪 kalau awak dah buat ea.
 ## Day 14 (2026-12-19) · Timbang minggu 2
 
 Daily reminder 😃
-Timbang hari ni, rancang esok.
+Jom timbang hari ni & planning utk esok.
 
-Hari timbang kedua. Apa pun nombornya, guna sebagai panduan untuk minggu ketiga. Musim kenduri ni, pilih strategi mudah yang awak boleh buat di mana-mana.
+2nd day timbang. Apa pun result, guna sbg panduan untuk 3rd week 😃. Musim kenduri ni, pilih strategi yg mudah yang korang blh buat kt mana-mana 💪🏻
 
-👉 Tindakan hari ini: Timbang ikut arahan group. Kalau ada kenduri minggu ni, ambil protein dan sayur dulu sebelum yang lain.
+👉 action hari ini: Timbang ikut guidance coach. Kalau ada kenduri minggu ni, ambik protein & sayur dulu sblm benda lain 🫶🏻
 
-Reply 💪 kalau awak dah buat ea.
+Reply 💪 kalau awak dah buat.
 - Coach Nas
 
 #wedotransformations #kurusfitonlinecoaching #misifightobesiti
@@ -217,13 +217,13 @@ Reply 💪 kalau awak dah buat ea.
 ## Day 15 (2026-12-20) · Cuti sekolah
 
 Daily reminder 😃
-Cuti sekolah, rutin jangan cuti.
+Cuti sekolah, tapi rutin jgn ikut cuti 😆
 
-Ramai yang balik kampung atau bercuti. Tak perlu ikut rutin 100%. Cukup pegang dua habit teras supaya bila balik nanti tak perlu mula dari kosong.
+Ramai yg balik kampung or bercuti minggu ni. X perlu ikut rutin 100%, cukup pegang 2 habit utama. Nanti balik x payah start dari kosong 💪🏻
 
-👉 Tindakan hari ini: Pilih 2 habit teras yang awak akan kekalkan walau ke mana pun awak pergi minggu ni.
+👉 action hari ini: Pilih 2 habit utama yg korang nak kekalkan walau kat mana pun minggu ni 🫶🏻
 
-Reply 💪 kalau awak dah buat ea.
+Reply 💪 kalau awak dah buat.
 - Coach Nas
 
 #wedotransformations #kurusfitonlinecoaching #misifightobesiti
@@ -231,13 +231,13 @@ Reply 💪 kalau awak dah buat ea.
 ## Day 16 (2026-12-21) · Gembira sekarang
 
 Daily reminder 😃
-Jangan tunggu kurus baru nak gembira.
+Jgn tunggu kurus baru nak happy 😃
 
-Ramai letak syarat: "Bila dah kurus, baru saya happy." Sebenarnya setiap hari awak jaga diri pun dah patut dihargai. Nikmati prosesnya juga.
+Ramai letak syarat "bila dah kurus baru saya happy". Padahal setiap hari korang jaga diri pun dah patut dibanggakan. Enjoy the process jugak ye 🥰
 
-👉 Tindakan hari ini: Tulis satu perkara yang awak suka tentang diri awak hari ni, bukan tentang berat.
+👉 action hari ini: Tulis satu benda yg korang suka pasal diri sendiri hari ni. Bukan pasal berat tau 😉
 
-Reply 💪 kalau awak dah buat ea.
+Reply 💪 kalau awak dah buat.
 - Coach Nas
 
 "The implicit assumption behind any goal is this: ‘Once I reach my goal, then I’ll be happy.’" (James Clear)
@@ -247,13 +247,13 @@ Reply 💪 kalau awak dah buat ea.
 ## Day 17 (2026-12-22) · Perlahan pun okay
 
 Daily reminder 😃
-Penat? Perlahan pun tetap bergerak.
+Penat? Slow pun takpe, asal x berhenti 💪🏻
 
-Minggu terakhir, ada yang mula penat. Tak apa kalau langkah perlahan sikit. Asalkan kita tak berhenti, kita masih dalam perjalanan yang betul.
+Last week ni ada yg dah mula rasa penat. Normal je. Jalan perlahan sikit pun okay, janji kita still bergerak ke depan 😃
 
-👉 Tindakan hari ini: Kalau hari ni berat, buat sekurang-kurangnya satu habit teras sahaja.
+👉 action hari ini: Kalau hari ni rasa berat, buat at least SATU habit utama je dulu 🫶🏻
 
-Reply 💪 kalau awak dah buat ea.
+Reply 💪 kalau awak dah buat.
 - Coach Nas
 
 #wedotransformations #kurusfitonlinecoaching #misifightobesiti
@@ -261,13 +261,13 @@ Reply 💪 kalau awak dah buat ea.
 ## Day 18 (2026-12-23) · Pinggan berwarna
 
 Daily reminder 😃
-Pinggan berwarna, pilihan lebih seimbang.
+Pinggan colorful, pilihan lagi seimbang 🥗
 
-Hari ni topik macro dan micro. Cara paling mudah untuk mula: tengok warna pinggan. Lebih banyak warna, biasanya lebih seimbang pilihan kita.
+Hari ni topik macro & micro. Cara paling senang nak start: tengok warna pinggan. Lagi banyak warna, biasanya lagi seimbang pilihan kita 😃
 
-👉 Tindakan hari ini: Pastikan sekurang-kurangnya 3 warna dalam satu waktu makan hari ni.
+👉 action hari ini: Pastikan ada at least 3 warna dalam satu waktu makan hari ni 🫶🏻
 
-Reply 💪 kalau awak dah buat ea.
+Reply 💪 kalau awak dah buat.
 - Coach Nas
 
 #wedotransformations #kurusfitonlinecoaching #misifightobesiti
@@ -275,13 +275,13 @@ Reply 💪 kalau awak dah buat ea.
 ## Day 19 (2026-12-24) · Baca label
 
 Daily reminder 😃
-Baca label, kenal apa yang awak makan.
+Jom belajar baca label 🔍
 
-Hari ni topik food label. Mula perasan benda kecil, macam saiz hidangan dan gula tersembunyi. Orang yang berjaya biasanya perhatikan perkara yang orang lain abaikan.
+Hari ni topik food label. Mula perasan benda kecik, mcm saiz hidangan & gula tersembunyi. Orang yg berjaya ni biasanya perasan benda yg orang lain x perasan 😉
 
-👉 Tindakan hari ini: Ambil satu makanan bungkus di rumah dan baca labelnya bersama coach hari ni.
+👉 action hari ini: Ambik satu makanan bungkus kat rumah, baca label dia sama2 dgn coach hari ni 💪🏻
 
-Reply 💪 kalau awak dah buat ea.
+Reply 💪 kalau awak dah buat.
 - Coach Nas
 
 "People who excel tend to obsess over the details." (James Clear)
@@ -291,13 +291,13 @@ Reply 💪 kalau awak dah buat ea.
 ## Day 20 (2026-12-25) · Sebelum timbang akhir
 
 Daily reminder 😃
-Esok timbang akhir. Cuti pun, kekal tenang.
+Esok timbang akhir! Cuti pun, kekal chill 😃
 
-Esok timbang akhir. Hari ni cuti umum, jadi mungkin ada jamuan. Nikmati dengan sederhana dan ikut pelan macam biasa. Usaha 19 hari lepas dah cukup.
+Hari ni cuti umum, mungkin ada jamuan. Enjoy sederhana & ikut plan mcm biasa. Usaha 19 hari ni dah cukup, x perlu buat benda pelik2 last minute 🫶🏻
 
-👉 Tindakan hari ini: Makan ikut plan, minum air dan tidur awal. Jangan skip makan untuk kejar nombor. Selamat Hari Krismas kepada yang meraikan.
+👉 action hari ini: Makan ikut plan, minum air cukup & tidur awal. JANGAN skip makan sbb nak kejar nombor ye 🙏🏻 Selamat Hari Krismas kpd yg meraikan 🎄
 
-Reply 💪 kalau awak dah buat ea.
+Reply 💪 kalau awak dah buat.
 - Coach Nas
 
 #wedotransformations #kurusfitonlinecoaching #misifightobesiti
@@ -305,13 +305,13 @@ Reply 💪 kalau awak dah buat ea.
 ## Day 21 (2026-12-26) · Day 21
 
 Daily reminder 😃
-Day 21. Awak dah buktikan sesuatu.
+Day 21! Korang dah buktikan korang boleh 🎉
 
-Tahniah sebab sampai ke Day 21! Apa pun nombor hari ni, awak dah buktikan awak mampu konsisten. Jom bawa satu habit ni masuk tahun baru.
+Tahniah sbb sampai ke Day 21! Apa pun nombor hari ni, korang dah buktikan korang mampu konsisten. Jom bawa satu habit ni masuk 2027 💪🏻
 
-👉 Tindakan hari ini: Timbang akhir ikut arahan group, dan share satu habit yang awak nak bawa ke tahun 2027.
+👉 action hari ini: Timbang akhir ikut guidance coach, & share satu habit yg korang nak bawa ke 2027 🫶🏻
 
-Reply 💪 kalau awak dah buat ea.
+Reply 💪 kalau awak dah buat.
 - Coach Nas
 
 #wedotransformations #kurusfitonlinecoaching #misifightobesiti
