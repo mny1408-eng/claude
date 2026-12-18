@@ -189,7 +189,7 @@ Reply 💪 kalau awak dah buat.
 ## Day 13 (2026-12-18) · Hujung minggu
 
 Daily reminder 😃
-Jumaat ni jangan jadikan lesen utk longgar ye 😅
+Jumaat ni jgn jadikan lesen utk longgar ye 😅
 
 Weekend ni mesti ada kenduri, jalan-jalan, makan luar. Takpe nak enjoy, tapi pergi dgn plan siap2. Bila dah plan awal, lagi tenang & x rasa bersalah lepas tu 😃
 
@@ -233,9 +233,9 @@ Reply 💪 kalau awak dah buat.
 Daily reminder 😃
 Jgn tunggu kurus baru nak happy 😃
 
-Ramai letak syarat "bila dah kurus baru saya happy". Padahal setiap hari korang jaga diri pun dah patut dibanggakan. Enjoy the process jugak ye 🥰
+Ramai letak syarat "bila dah kurus baru saya happy". Padahal setiap hari korang jaga diri pun dah patut dibanggakan 😃
 
-👉 action hari ini: Tulis satu benda yg korang suka pasal diri sendiri hari ni. Bukan pasal berat tau 😉
+👉 action hari ini: Tulis satu benda yg korang suka pasal diri sendiri hari ni, selain berat badan 🫶🏻
 
 Reply 💪 kalau awak dah buat.
 - Coach Nas
@@ -249,7 +249,7 @@ Reply 💪 kalau awak dah buat.
 Daily reminder 😃
 Penat? Slow pun takpe, asal x berhenti 💪🏻
 
-Last week ni ada yg dah mula rasa penat. Normal je. Jalan perlahan sikit pun okay, janji kita still bergerak ke depan 😃
+Last week ni ada yg dah mula rasa penat. Normal je. Jalan perlahan sikit pun okay, janji still bergerak 😃
 
 👉 action hari ini: Kalau hari ni rasa berat, buat at least SATU habit utama je dulu 🫶🏻
 
@@ -261,7 +261,7 @@ Reply 💪 kalau awak dah buat.
 ## Day 18 (2026-12-23) · Pinggan berwarna
 
 Daily reminder 😃
-Pinggan colorful, pilihan lagi seimbang 🥗
+Pinggan colorful, pilihan lagi seimbang
 
 Hari ni topik macro & micro. Cara paling senang nak start: tengok warna pinggan. Lagi banyak warna, biasanya lagi seimbang pilihan kita 😃
 
@@ -275,9 +275,9 @@ Reply 💪 kalau awak dah buat.
 ## Day 19 (2026-12-24) · Baca label
 
 Daily reminder 😃
-Jom belajar baca label 🔍
+Jom belajar baca label
 
-Hari ni topik food label. Mula perasan benda kecik, mcm saiz hidangan & gula tersembunyi. Orang yg berjaya ni biasanya perasan benda yg orang lain x perasan 😉
+Hari ni topik food label. Cuba perasan benda kecik mcm saiz hidangan & gula tersembunyi. Mula2 mmg leceh sikit, lama2 jadi biasa 😃
 
 👉 action hari ini: Ambik satu makanan bungkus kat rumah, baca label dia sama2 dgn coach hari ni 💪🏻
 
@@ -295,7 +295,7 @@ Esok timbang akhir! Cuti pun, kekal chill 😃
 
 Hari ni cuti umum, mungkin ada jamuan. Enjoy sederhana & ikut plan mcm biasa. Usaha 19 hari ni dah cukup, x perlu buat benda pelik2 last minute 🫶🏻
 
-👉 action hari ini: Makan ikut plan, minum air cukup & tidur awal. JANGAN skip makan sbb nak kejar nombor ye 🙏🏻 Selamat Hari Krismas kpd yg meraikan 🎄
+👉 action hari ini: Makan ikut plan, minum air cukup & tidur awal. Jangan skip makan sbb nak kejar nombor ye 🫶🏻 Selamat Hari Krismas kpd yg meraikan
 
 Reply 💪 kalau awak dah buat.
 - Coach Nas
@@ -305,7 +305,7 @@ Reply 💪 kalau awak dah buat.
 ## Day 21 (2026-12-26) · Day 21
 
 Daily reminder 😃
-Day 21! Korang dah buktikan korang boleh 🎉
+Day 21! Korang dah buktikan korang boleh 💪🏻
 
 Tahniah sbb sampai ke Day 21! Apa pun nombor hari ni, korang dah buktikan korang mampu konsisten. Jom bawa satu habit ni masuk 2027 💪🏻
 
