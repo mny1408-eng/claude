@@ -127,9 +127,9 @@ CAROUSEL_BROWSER=$PWD/scripts/chrome-proxy.sh npm run carousel -- <id>
    - `draft: true`, so Coach Nas approves in Metricool.
    - `instagramData {type: POST}`, `facebookData {type: POST}`, `threadsData {type: POST}`.
    - `tiktokData.title`: required, ≤ 90 characters, taken from the hook.
-   - caption: the Reel's IG caption from the plan, adjusted for a carousel (no "video ni"), plus the six hashtags
-     (replace any shorter hashtag line from the plan with this one, so #teamfitvengers is always there):
-     `#wedotransformations #kurusfitonlinecoaching #misifightobesiti #coachnas #tipskurus #teamfitvengers`.
+   - caption: the Reel's IG caption from the plan, adjusted for a carousel (no "video ni"), plus the five hashtags
+     (replace any hashtag line from the plan with this one; #tipskurus is retired since 20 Dec 2026):
+     `#wedotransformations #kurusfitonlinecoaching #misifightobesiti #coachnas #teamfitvengers`.
 
 ## 6. Record and report
 - In the week plan page's production-status section, add one line per carousel: date, title, "Metricool DRAFT", time, planner link.
