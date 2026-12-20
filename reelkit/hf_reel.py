@@ -43,8 +43,8 @@ html, body { width:1080px; height:1920px; overflow:hidden; background:#000; font
 .sm { font-size:28px; font-weight:700; letter-spacing:2px; color:var(--gold); margin-bottom:8px; }
 .hl { background:var(--gold); color:var(--ink); border-radius:12px; padding:0 14px; }
 .num { display:inline-flex; width:58px; height:58px; border-radius:50%; background:var(--gold); color:var(--ink); font-size:34px; font-weight:800; align-items:center; justify-content:center; margin-right:14px; vertical-align:middle; }
-.hookpill { background:var(--ink); color:#fff; border:3px solid var(--gold); border-radius:999px; padding:10px 30px; font-size:40px; font-weight:800; line-height:1.25; text-align:center; max-width:860px; box-shadow:0 10px 30px rgba(0,0,0,.35); }
-.hookB { display:inline-block; color:var(--ink); background:var(--gold); border-radius:999px; padding:0 16px; }
+.hookpill { background:var(--ink); color:#fff; border:3px solid var(--gold); border-radius:12px; padding:10px 30px; font-size:40px; font-weight:800; line-height:1.25; text-align:center; max-width:860px; box-shadow:0 10px 30px rgba(0,0,0,.35); }
+.hookB { display:inline-block; color:var(--ink); background:var(--gold); border-radius:6px; padding:0 16px; }
 .stamp { position:absolute; font-size:56px; font-weight:800; color:var(--marker); border:7px solid var(--marker); border-radius:16px; padding:2px 22px; background:rgba(247,245,237,.95); letter-spacing:3px; white-space:nowrap; }
 .chips { display:flex; gap:14px; justify-content:center; flex-wrap:wrap; margin-top:14px; }
 .pill { background:var(--gold); color:var(--ink); font-size:38px; font-weight:800; border-radius:999px; padding:6px 24px; white-space:nowrap; }
