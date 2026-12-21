@@ -1,4 +1,5 @@
-"""Generate hybrid carousels (photo cover, plain 2-4, photo CTA) at 1080x1440.
+"""Portraits assigned by rotation: all 5 used once before any repeats.
+Generate hybrid carousels (photo cover, plain 2-4, photo CTA) at 1080x1440.
 Content source: Notion ACTIVE WEEK PLAN 21-27 DEC 2026, Diamond Carousel ChatGPT.
 Usage: python3 gen.py  -> writes <slug>/slideN.html ; then render with render.js
 """
@@ -85,13 +86,13 @@ def cta(c):
 Y = lambda s: f'<span class="y">{s}</span>'
 
 CAROUSELS = [
-    dict(slug="1-isnin-2130", img="IMG_1878", pill="TIPS LUNCH", kick="Lunch depan laptop?",
+    dict(slug="1-isnin-2130", img="IMG_1873", pill="TIPS LUNCH", kick="Lunch depan laptop?",
          h1=f"Email boleh {Y('tunggu')} masa lunch",
          s=[(f"Sebelum buka bekal, {Y('mute notification')} dan {Y('tutup laptop')} sekejap.", None),
             (f"Kalau meja tu buat tangan automatik cari mouse, cuba {Y('makan kat pantry')} bila ada ruang.", None),
             (f"Lepas makan, {Y('baru buka balik email')} yang awak nak sambung tadi.", None)],
          cta=f"{Y('Save')} untuk lunch kerja esok.", btn="🔖 Simpan post ni"),
-    dict(slug="2-selasa-2130", img="IMG_1883", pill="INFO PINGGAN", kick="Suku · suku · separuh",
+    dict(slug="2-selasa-2130", img="IMG_1867", pill="INFO PINGGAN", kick="Suku · suku · separuh",
          h1=f"Kat nasi campur, mana {Y('suku')} awak?",
          s=[(f"{Y('Suku pinggan')} untuk nasi. Kalau ambil ubi atau mi, itu pun masuk bahagian ni.", "KKM, Pinggan Sihat Malaysia"),
             (f"{Y('Suku lagi')} untuk lauk macam ikan, ayam, telur atau tempe.", "KKM, Pinggan Sihat Malaysia"),
@@ -103,7 +104,7 @@ CAROUSELS = [
             (f"Masa check-in, bawa {Y('satu situasi yang susah')}. Contohnya, lunch selalu tertunda bila jadual kerja berubah.", None),
             (f"Ada soalan sebelum check-in seterusnya? Awak boleh {Y('tanya tengah minggu')} juga.", None)],
          cta=f"Nak join? {Y('Tekan link kat bio.')}", btn="👉 Link kat bio", disc="Result berbeza ikut individu."),
-    dict(slug="4-khamis-2130", img="IMG_1867", pill="TIPS CUTI", kick="Balik kampung",
+    dict(slug="4-khamis-2130", img="IMG_1878", pill="TIPS CUTI", kick="Balik kampung",
          h1=f"Jem balik kampung? {Y('Bekal')} apa?",
          s=[(f"Sebelum keluar, pack {Y('air kosong')}, {Y('buah')} yang senang makan dan {Y('kacang')} kalau sesuai.", None),
             (f"Kalau nak bawa telur rebus, simpan dalam {Y('cooler bag dengan ice pack')}.", "USDA FSIS, Keeping Bag Lunches Safe"),
@@ -115,7 +116,7 @@ CAROUSELS = [
             (f"Kat nasi campur, lauk protein boleh jadi {Y('telur, ikan, ayam, tauhu atau tempe')}.", None),
             (f"Cuba perasan {Y('bila awak mula lapar semula')}. Bandingkan hari yang waktu lunch dan portion lebih kurang sama.", None)],
          cta=f"{Y('Save')} untuk pilih lauk nanti.", btn="🔖 Simpan post ni"),
-    dict(slug="6-sabtu-0700", img="IMG_1873", pill="TIPS CUTI", kick="Minum petang",
+    dict(slug="6-sabtu-0700", img="IMG_1867", pill="TIPS CUTI", kick="Minum petang",
          h1=f"Kuih petang cuti, {Y('susun meja')} dulu",
          s=[(f"Letak {Y('buah yang dah siap potong')} kat tengah meja, senang semua orang ambil.", None),
             (f"Kalau nak kuih, ambil yang awak memang teringin dan letak atas {Y('pinggan kecil')}.", None),
@@ -133,7 +134,7 @@ CAROUSELS = [
             (f"Kajian tu tengok kesan {Y('dalam hari yang sama')}, dalam keadaan kajian yang terkawal.", "Buffey et al., Sports Med 2022"),
             (f"Kalau lepas sarapan biasanya terus duduk lama, cuba selit {Y('satu jalan santai')} ikut ruang yang ada.", None)],
          cta=f"{Y('Save')} untuk sarapan hujung minggu.", btn="🔖 Simpan post ni"),
-    dict(slug="9-ahad-2130", img="IMG_1874", pill="AZAM JANUARI", kick="Satu habit je",
+    dict(slug="9-ahad-2130", img="IMG_1878", pill="AZAM JANUARI", kick="Satu habit je",
          h1=f"Malam Isnin, letak {Y('bekas bekal')} dulu",
          s=[(f"Untuk minggu pertama Januari, {Y('pilih satu benda')} yang awak nak ulang. Contoh ni cuma sediakan bekas lunch.", None),
             (f"Bila lepas kemas makan malam, letak bekas tu kat {Y('hujung kaunter dapur')}.", None),
