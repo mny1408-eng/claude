@@ -1,0 +1,221 @@
+{
+ "week": "2026-12-21",
+ "carousels": [
+  {
+   "slug": "1-isnin-2130",
+   "img": "IMG_1873",
+   "pill": "TIPS LUNCH",
+   "kick": "Lunch depan laptop?",
+   "h1": "Email boleh *tunggu* masa lunch",
+   "slides": [
+    {
+     "text": "Sebelum buka bekal, *mute notification* dan *tutup laptop* sekejap.",
+     "src": null
+    },
+    {
+     "text": "Kalau meja tu buat tangan automatik cari mouse, cuba *makan kat pantry* bila ada ruang.",
+     "src": null
+    },
+    {
+     "text": "Lepas makan, *baru buka balik email* yang awak nak sambung tadi.",
+     "src": null
+    }
+   ],
+   "cta": "*Save* untuk lunch kerja esok.",
+   "btn": "🔖 Simpan post ni",
+   "disc": null
+  },
+  {
+   "slug": "2-selasa-2130",
+   "img": "IMG_1867",
+   "pill": "INFO PINGGAN",
+   "kick": "Suku · suku · separuh",
+   "h1": "Kat nasi campur, mana *suku* awak?",
+   "slides": [
+    {
+     "text": "*Suku pinggan* untuk nasi. Kalau ambil ubi atau mi, itu pun masuk bahagian ni.",
+     "src": "KKM, Pinggan Sihat Malaysia"
+    },
+    {
+     "text": "*Suku lagi* untuk lauk macam ikan, ayam, telur atau tempe.",
+     "src": "KKM, Pinggan Sihat Malaysia"
+    },
+    {
+     "text": "*Separuh lagi* untuk sayur dan buah. Contoh kat kedai: kubis, timun dan betik kalau ada.",
+     "src": "KKM, Pinggan Sihat Malaysia"
+    }
+   ],
+   "cta": "*Share* dengan geng nasi campur awak.",
+   "btn": "📤 Share post ni",
+   "disc": null
+  },
+  {
+   "slug": "3-rabu-2130",
+   "img": "IMG_1883",
+   "pill": "21-DAY CHALLENGE",
+   "kick": "Azam tahun baru?",
+   "h1": "*Check-in* bila jadual minggu dah lari",
+   "slides": [
+    {
+     "text": "Dalam 21-Day Challenge, ada *check-in mingguan* untuk tengok apa yang jalan dalam rutin awak.",
+     "src": null
+    },
+    {
+     "text": "Masa check-in, bawa *satu situasi yang susah*. Contohnya, lunch selalu tertunda bila jadual kerja berubah.",
+     "src": null
+    },
+    {
+     "text": "Ada soalan sebelum check-in seterusnya? Awak boleh *tanya tengah minggu* juga.",
+     "src": null
+    }
+   ],
+   "cta": "Nak join? *Tekan link kat bio.*",
+   "btn": "👉 Link kat bio",
+   "disc": "Result berbeza ikut individu."
+  },
+  {
+   "slug": "4-khamis-2130",
+   "img": "IMG_1878",
+   "pill": "TIPS CUTI",
+   "kick": "Balik kampung",
+   "h1": "Jem balik kampung? *Bekal* apa?",
+   "slides": [
+    {
+     "text": "Sebelum keluar, pack *air kosong*, *buah* yang senang makan dan *kacang* kalau sesuai.",
+     "src": null
+    },
+    {
+     "text": "Kalau nak bawa telur rebus, simpan dalam *cooler bag dengan ice pack*.",
+     "src": "USDA FSIS, Keeping Bag Lunches Safe"
+    },
+    {
+     "text": "Bila dah berhenti dan nak makan betul-betul, *tengok lauk dulu*. Ikan, ayam atau tempe antara pilihan kat R&R.",
+     "src": null
+    }
+   ],
+   "cta": "*Save* sebelum zip beg balik kampung.",
+   "btn": "🔖 Simpan post ni",
+   "disc": null
+  },
+  {
+   "slug": "5-jumaat-2130",
+   "img": "IMG_1874",
+   "pill": "INFO PROTEIN",
+   "kick": "Lauk lunch",
+   "h1": "Kenapa lauk lunch boleh bantu *kenyang*?",
+   "slides": [
+    {
+     "text": "Kajian jangka pendek dapati hidangan lebih tinggi protein *boleh bantu* sesetengah orang rasa lebih kenyang.",
+     "src": "Leidy et al., Am J Clin Nutr 2015"
+    },
+    {
+     "text": "Kat nasi campur, lauk protein boleh jadi *telur, ikan, ayam, tauhu atau tempe*.",
+     "src": null
+    },
+    {
+     "text": "Cuba perasan *bila awak mula lapar semula*. Bandingkan hari yang waktu lunch dan portion lebih kurang sama.",
+     "src": null
+    }
+   ],
+   "cta": "*Save* untuk pilih lauk nanti.",
+   "btn": "🔖 Simpan post ni",
+   "disc": null
+  },
+  {
+   "slug": "6-sabtu-0700",
+   "img": "IMG_1867",
+   "pill": "TIPS CUTI",
+   "kick": "Minum petang",
+   "h1": "Kuih petang cuti, *susun meja* dulu",
+   "slides": [
+    {
+     "text": "Letak *buah yang dah siap potong* kat tengah meja, senang semua orang ambil.",
+     "src": null
+    },
+    {
+     "text": "Kalau nak kuih, ambil yang awak memang teringin dan letak atas *pinggan kecil*.",
+     "src": null
+    },
+    {
+     "text": "Kalau bancuh teh sekali, cuba buat *kurang manis* dari biasa.",
+     "src": null
+    }
+   ],
+   "cta": "*Komen* kuih yang awak selalu cari.",
+   "btn": "💬 Komen kat bawah",
+   "disc": null
+  },
+  {
+   "slug": "7-sabtu-2130",
+   "img": "IMG_1883",
+   "pill": "21-DAY CHALLENGE",
+   "kick": "Kerja shift?",
+   "h1": "Shift berubah, *plan makan* macam mana?",
+   "slides": [
+    {
+     "text": "21-Day Challenge sesuai dipertimbangkan kalau *waktu makan berubah* ikut shift atau urusan keluarga.",
+     "src": null
+    },
+    {
+     "text": "Plan makan disusun *ikut jadual kerja awak*. Tengok waktu yang memang ada ruang untuk makan.",
+     "src": null
+    },
+    {
+     "text": "Kalau awak okay *share gambar lunch* dalam group, itu salah satu rutin program.",
+     "src": null
+    }
+   ],
+   "cta": "Nak join? *Tekan link kat bio.*",
+   "btn": "👉 Link kat bio",
+   "disc": "Result berbeza ikut individu."
+  },
+  {
+   "slug": "8-ahad-0700",
+   "img": "IMG_1873",
+   "pill": "INFO",
+   "kick": "Lepas makan",
+   "h1": "Dah sarapan? *Bangun jalan* sekejap",
+   "slides": [
+    {
+     "text": "Dalam kajian jangka pendek, selang duduk lama dengan *jalan ringan* kurangkan kenaikan gula selepas makan berbanding duduk berterusan.",
+     "src": "Buffey et al., Sports Med 2022"
+    },
+    {
+     "text": "Kajian tu tengok kesan *dalam hari yang sama*, dalam keadaan kajian yang terkawal.",
+     "src": "Buffey et al., Sports Med 2022"
+    },
+    {
+     "text": "Kalau lepas sarapan biasanya terus duduk lama, cuba selit *satu jalan santai* ikut ruang yang ada.",
+     "src": null
+    }
+   ],
+   "cta": "*Save* untuk sarapan hujung minggu.",
+   "btn": "🔖 Simpan post ni",
+   "disc": null
+  },
+  {
+   "slug": "9-ahad-2130",
+   "img": "IMG_1878",
+   "pill": "AZAM JANUARI",
+   "kick": "Satu habit je",
+   "h1": "Malam Isnin, letak *bekas bekal* dulu",
+   "slides": [
+    {
+     "text": "Untuk minggu pertama Januari, *pilih satu benda* yang awak nak ulang. Contoh ni cuma sediakan bekas lunch.",
+     "src": null
+    },
+    {
+     "text": "Bila lepas kemas makan malam, letak bekas tu kat *hujung kaunter dapur*.",
+     "src": null
+    },
+    {
+     "text": "Esok sebelum keluar, guna bekas tu kalau ada lauk dah siap. Kalau tak sempat, pilih *tempat tapau yang awak dah kenal*.",
+     "src": null
+    }
+   ],
+   "cta": "*Save* sebelum plan minggu pertama Januari.",
+   "btn": "🔖 Simpan post ni",
+   "disc": null
+  }
+ ]
+}

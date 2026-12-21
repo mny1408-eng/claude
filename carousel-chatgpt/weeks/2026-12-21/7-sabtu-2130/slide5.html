@@ -1,0 +1,20 @@
+<!DOCTYPE html><html><head><meta charset='utf-8'><link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@600;700;800;900&display=block" rel="stylesheet"><style>*{margin:0;padding:0;box-sizing:border-box}
+body{width:1080px;height:1440px;overflow:hidden;font-family:'Montserrat',sans-serif}
+.top{position:absolute;top:56px;left:72px;right:72px;display:flex;justify-content:space-between;align-items:center;color:#fff;font-weight:700;font-size:24px;letter-spacing:3px;z-index:2}
+.pill{background:#FFD23F;color:#10241F;padding:10px 22px;border-radius:40px;font-weight:800;letter-spacing:2px}
+.foot{position:absolute;left:72px;right:72px;bottom:64px;display:flex;justify-content:space-between;align-items:center;color:rgba(255,255,255,.9);font-size:26px;font-weight:600;border-top:2px solid rgba(255,210,63,.55);padding-top:26px;z-index:2}
+.swipe{color:#FFD23F;font-weight:800;letter-spacing:2px}
+span.y{color:#FFD23F}
+.c{position:relative;width:1080px;height:1440px;background-image:url(../../../portraits/IMG_1883.png);background-repeat:no-repeat;background-size:cover;background-position:center 20%}
+.shade{position:absolute;inset:0;background:linear-gradient(180deg,rgba(10,28,24,.55) 0%,rgba(10,28,24,0) 16%,rgba(10,28,24,0) 40%,rgba(10,28,24,.84) 61%,rgba(8,22,19,.97) 100%)}
+.txt{position:absolute;left:72px;right:72px;bottom:190px;z-index:2}
+.kick{color:#fff;font-weight:700;font-size:30px;letter-spacing:4px;text-transform:uppercase;margin-bottom:22px;display:flex;align-items:center;gap:16px}
+.kick:before{content:"";width:56px;height:5px;background:#FFD23F;display:inline-block}
+h1{font-weight:900;font-size:120px;line-height:1.0;color:#fff;letter-spacing:-2px;text-transform:uppercase}
+.btn{display:inline-flex;align-items:center;gap:14px;margin-top:36px;background:#FFD23F;color:#10241F;font-weight:800;font-size:34px;padding:20px 34px;border-radius:60px}
+.disc{margin-top:22px;color:rgba(255,255,255,.8);font-size:24px;font-weight:600;font-style:italic}
+</style></head><body><div class="c"><div class="shade"></div><div class="top"><span>COACH NAS</span><span class="pill">21-DAY CHALLENGE</span></div><div class="txt"><h1>Nak join? <span class="y">Tekan link kat bio.</span></h1><div class="btn">👉 Link kat bio</div><div class="disc">Result berbeza ikut individu.</div></div><div class="foot"><span>@coachnas.pharmacist</span><span>Clinical pharmacist · Wellness coach</span></div></div><script>
+function fit(sel,maxH,min){const e=document.querySelector(sel);if(!e)return;let s=parseFloat(getComputedStyle(e).fontSize);
+while(e.offsetHeight>maxH&&s>min){s-=2;e.style.fontSize=s+'px';}}
+document.fonts.ready.then(()=>{fit('h1',400,60);fit('p.main',620,48);document.body.dataset.ready=1;});
+</script></body></html>

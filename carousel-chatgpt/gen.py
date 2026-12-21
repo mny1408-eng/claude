@@ -1,7 +1,13 @@
-"""Portraits assigned by rotation: all 5 used once before any repeats.
-Generate hybrid carousels (photo cover, plain 2-4, photo CTA) at 1080x1440.
-Content source: Notion ACTIVE WEEK PLAN 21-27 DEC 2026, Diamond Carousel ChatGPT.
-Usage: python3 gen.py  -> writes <slug>/slideN.html ; then render with render.js
+"""Coach Nas weekly carousel generator (hybrid: photo cover, plain 2-4, photo CTA), 1080x1440 JPG.
+
+Usage:
+  python3 gen.py weeks/YYYY-MM-DD.json      # writes weeks/YYYY-MM-DD/<slug>/slideN.html
+  node render.js weeks/YYYY-MM-DD           # renders JPGs + preview.png + covers.png + zip
+
+Week JSON: {"week": "YYYY-MM-DD", "carousels": [{slug, img?, pill, kick, h1, slides:[{text, src}] x3,
+            cta, btn, disc?}]}  Wrap words in *asterisks* to make them yellow.
+If "img" is missing, portraits in ./portraits are assigned by rotation (all used once before any repeat,
+never the same portrait two carousels in a row).
 """
 import os
 
@@ -29,7 +35,7 @@ body{width:1080px;height:1440px;overflow:hidden;font-family:'Montserrat',sans-se
 span.y{color:#FFD23F}
 """
 
-PHOTO = """.c{position:relative;width:1080px;height:1440px;background-image:url(../portraits/%(img)s.png);background-repeat:no-repeat;%(bg)s}
+PHOTO = """.c{position:relative;width:1080px;height:1440px;background-image:url(../../../portraits/%(img)s.png);background-repeat:no-repeat;%(bg)s}
 .shade{position:absolute;inset:0;background:linear-gradient(180deg,rgba(10,28,24,.55) 0%%,rgba(10,28,24,0) 16%%,rgba(10,28,24,0) 40%%,rgba(10,28,24,.84) 61%%,rgba(8,22,19,.97) 100%%)}
 .txt{position:absolute;left:72px;right:72px;bottom:190px;z-index:2}
 .kick{color:#fff;font-weight:700;font-size:30px;letter-spacing:4px;text-transform:uppercase;margin-bottom:22px;display:flex;align-items:center;gap:16px}
@@ -83,70 +89,36 @@ def cta(c):
     return page(css, body, 400)
 
 
-Y = lambda s: f'<span class="y">{s}</span>'
 
-CAROUSELS = [
-    dict(slug="1-isnin-2130", img="IMG_1873", pill="TIPS LUNCH", kick="Lunch depan laptop?",
-         h1=f"Email boleh {Y('tunggu')} masa lunch",
-         s=[(f"Sebelum buka bekal, {Y('mute notification')} dan {Y('tutup laptop')} sekejap.", None),
-            (f"Kalau meja tu buat tangan automatik cari mouse, cuba {Y('makan kat pantry')} bila ada ruang.", None),
-            (f"Lepas makan, {Y('baru buka balik email')} yang awak nak sambung tadi.", None)],
-         cta=f"{Y('Save')} untuk lunch kerja esok.", btn="🔖 Simpan post ni"),
-    dict(slug="2-selasa-2130", img="IMG_1867", pill="INFO PINGGAN", kick="Suku · suku · separuh",
-         h1=f"Kat nasi campur, mana {Y('suku')} awak?",
-         s=[(f"{Y('Suku pinggan')} untuk nasi. Kalau ambil ubi atau mi, itu pun masuk bahagian ni.", "KKM, Pinggan Sihat Malaysia"),
-            (f"{Y('Suku lagi')} untuk lauk macam ikan, ayam, telur atau tempe.", "KKM, Pinggan Sihat Malaysia"),
-            (f"{Y('Separuh lagi')} untuk sayur dan buah. Contoh kat kedai: kubis, timun dan betik kalau ada.", "KKM, Pinggan Sihat Malaysia")],
-         cta=f"{Y('Share')} dengan geng nasi campur awak.", btn="📤 Share post ni"),
-    dict(slug="3-rabu-2130", img="IMG_1883", pill="21-DAY CHALLENGE", kick="Azam tahun baru?",
-         h1=f"{Y('Check-in')} bila jadual minggu dah lari",
-         s=[(f"Dalam 21-Day Challenge, ada {Y('check-in mingguan')} untuk tengok apa yang jalan dalam rutin awak.", None),
-            (f"Masa check-in, bawa {Y('satu situasi yang susah')}. Contohnya, lunch selalu tertunda bila jadual kerja berubah.", None),
-            (f"Ada soalan sebelum check-in seterusnya? Awak boleh {Y('tanya tengah minggu')} juga.", None)],
-         cta=f"Nak join? {Y('Tekan link kat bio.')}", btn="👉 Link kat bio", disc="Result berbeza ikut individu."),
-    dict(slug="4-khamis-2130", img="IMG_1878", pill="TIPS CUTI", kick="Balik kampung",
-         h1=f"Jem balik kampung? {Y('Bekal')} apa?",
-         s=[(f"Sebelum keluar, pack {Y('air kosong')}, {Y('buah')} yang senang makan dan {Y('kacang')} kalau sesuai.", None),
-            (f"Kalau nak bawa telur rebus, simpan dalam {Y('cooler bag dengan ice pack')}.", "USDA FSIS, Keeping Bag Lunches Safe"),
-            (f"Bila dah berhenti dan nak makan betul-betul, {Y('tengok lauk dulu')}. Ikan, ayam atau tempe antara pilihan kat R&amp;R.", None)],
-         cta=f"{Y('Save')} sebelum zip beg balik kampung.", btn="🔖 Simpan post ni"),
-    dict(slug="5-jumaat-2130", img="IMG_1874", pill="INFO PROTEIN", kick="Lauk lunch",
-         h1=f"Kenapa lauk lunch boleh bantu {Y('kenyang')}?",
-         s=[(f"Kajian jangka pendek dapati hidangan lebih tinggi protein {Y('boleh bantu')} sesetengah orang rasa lebih kenyang.", "Leidy et al., Am J Clin Nutr 2015"),
-            (f"Kat nasi campur, lauk protein boleh jadi {Y('telur, ikan, ayam, tauhu atau tempe')}.", None),
-            (f"Cuba perasan {Y('bila awak mula lapar semula')}. Bandingkan hari yang waktu lunch dan portion lebih kurang sama.", None)],
-         cta=f"{Y('Save')} untuk pilih lauk nanti.", btn="🔖 Simpan post ni"),
-    dict(slug="6-sabtu-0700", img="IMG_1867", pill="TIPS CUTI", kick="Minum petang",
-         h1=f"Kuih petang cuti, {Y('susun meja')} dulu",
-         s=[(f"Letak {Y('buah yang dah siap potong')} kat tengah meja, senang semua orang ambil.", None),
-            (f"Kalau nak kuih, ambil yang awak memang teringin dan letak atas {Y('pinggan kecil')}.", None),
-            (f"Kalau bancuh teh sekali, cuba buat {Y('kurang manis')} dari biasa.", None)],
-         cta=f"{Y('Komen')} kuih yang awak selalu cari.", btn="💬 Komen kat bawah"),
-    dict(slug="7-sabtu-2130", img="IMG_1883", pill="21-DAY CHALLENGE", kick="Kerja shift?",
-         h1=f"Shift berubah, {Y('plan makan')} macam mana?",
-         s=[(f"21-Day Challenge sesuai dipertimbangkan kalau {Y('waktu makan berubah')} ikut shift atau urusan keluarga.", None),
-            (f"Plan makan disusun {Y('ikut jadual kerja awak')}. Tengok waktu yang memang ada ruang untuk makan.", None),
-            (f"Kalau awak okay {Y('share gambar lunch')} dalam group, itu salah satu rutin program.", None)],
-         cta=f"Nak join? {Y('Tekan link kat bio.')}", btn="👉 Link kat bio", disc="Result berbeza ikut individu."),
-    dict(slug="8-ahad-0700", img="IMG_1873", pill="INFO", kick="Lepas makan",
-         h1=f"Dah sarapan? {Y('Bangun jalan')} sekejap",
-         s=[(f"Dalam kajian jangka pendek, selang duduk lama dengan {Y('jalan ringan')} kurangkan kenaikan gula selepas makan berbanding duduk berterusan.", "Buffey et al., Sports Med 2022"),
-            (f"Kajian tu tengok kesan {Y('dalam hari yang sama')}, dalam keadaan kajian yang terkawal.", "Buffey et al., Sports Med 2022"),
-            (f"Kalau lepas sarapan biasanya terus duduk lama, cuba selit {Y('satu jalan santai')} ikut ruang yang ada.", None)],
-         cta=f"{Y('Save')} untuk sarapan hujung minggu.", btn="🔖 Simpan post ni"),
-    dict(slug="9-ahad-2130", img="IMG_1878", pill="AZAM JANUARI", kick="Satu habit je",
-         h1=f"Malam Isnin, letak {Y('bekas bekal')} dulu",
-         s=[(f"Untuk minggu pertama Januari, {Y('pilih satu benda')} yang awak nak ulang. Contoh ni cuma sediakan bekas lunch.", None),
-            (f"Bila lepas kemas makan malam, letak bekas tu kat {Y('hujung kaunter dapur')}.", None),
-            (f"Esok sebelum keluar, guna bekas tu kalau ada lauk dah siap. Kalau tak sempat, pilih {Y('tempat tapau yang awak dah kenal')}.", None)],
-         cta=f"{Y('Save')} sebelum plan minggu pertama Januari.", btn="🔖 Simpan post ni"),
-]
+import json, random, re, sys, glob
+
+def Y(s):
+    return re.sub(r"\*(.+?)\*", r'<span class="y">\1</span>', (s or "").replace("&", "&amp;"))
+
+
+def rotate(n, pool):
+    order = []
+    while len(order) < n:
+        batch = random.sample(pool, len(pool))
+        if order and batch[0] == order[-1]:
+            batch.append(batch.pop(0))
+        order += batch
+    return order[:n]
+
 
 if __name__ == "__main__":
     here = os.path.dirname(os.path.abspath(__file__))
-    for c in CAROUSELS:
-        d = os.path.join(here, c["slug"]); os.makedirs(d, exist_ok=True)
+    wk = json.load(open(sys.argv[1]))
+    pool = sorted(os.path.splitext(os.path.basename(p))[0] for p in glob.glob(os.path.join(here, "portraits", "*.png")))
+    missing = [c for c in wk["carousels"] if not c.get("img")]
+    for c, img in zip(missing, rotate(len(missing), pool)):
+        c["img"] = img
+    json.dump(wk, open(sys.argv[1], "w"), ensure_ascii=False, indent=1)  # record assignment
+    outdir = os.path.join(here, "weeks", wk["week"])
+    for c in wk["carousels"]:
+        c = dict(c, h1=Y(c["h1"]), cta=Y(c["cta"]), s=[(Y(s["text"]), s.get("src")) for s in c["slides"]])
+        d = os.path.join(outdir, c["slug"]); os.makedirs(d, exist_ok=True)
         files = [cover(c)] + [plain(c, i + 2, t, s) for i, (t, s) in enumerate(c["s"])] + [cta(c)]
         for i, html in enumerate(files, 1):
             open(os.path.join(d, f"slide{i}.html"), "w").write(html)
-    print("ok", len(CAROUSELS))
+        print(c["slug"], c["img"])
