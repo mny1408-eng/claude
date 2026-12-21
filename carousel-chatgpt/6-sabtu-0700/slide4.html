@@ -1,0 +1,18 @@
+<!DOCTYPE html><html><head><meta charset='utf-8'><link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@600;700;800;900&display=block" rel="stylesheet"><style>*{margin:0;padding:0;box-sizing:border-box}
+body{width:1080px;height:1440px;overflow:hidden;font-family:'Montserrat',sans-serif}
+.top{position:absolute;top:56px;left:72px;right:72px;display:flex;justify-content:space-between;align-items:center;color:#fff;font-weight:700;font-size:24px;letter-spacing:3px;z-index:2}
+.pill{background:#FFD23F;color:#10241F;padding:10px 22px;border-radius:40px;font-weight:800;letter-spacing:2px}
+.foot{position:absolute;left:72px;right:72px;bottom:64px;display:flex;justify-content:space-between;align-items:center;color:rgba(255,255,255,.9);font-size:26px;font-weight:600;border-top:2px solid rgba(255,210,63,.55);padding-top:26px;z-index:2}
+.swipe{color:#FFD23F;font-weight:800;letter-spacing:2px}
+span.y{color:#FFD23F}
+.c{position:relative;width:1080px;height:1440px;background:radial-gradient(circle at 85% 10%,#24584A 0%,#1C4A3E 40%,#123329 100%);color:#fff}
+.num{position:absolute;top:200px;left:80px;font-weight:900;font-size:200px;line-height:1;color:transparent;-webkit-text-stroke:3px rgba(255,210,63,.55)}
+.body{position:absolute;left:80px;right:80px;top:480px}
+.bar{width:90px;height:8px;background:#FFD23F;margin-bottom:44px}
+p.main{font-weight:800;font-size:84px;line-height:1.14;letter-spacing:-1px}
+.src{position:absolute;left:80px;right:80px;bottom:150px;font-size:22px;font-weight:600;color:rgba(255,255,255,.6)}
+</style></head><body><div class="c"><div class="top"><span>COACH NAS</span><span class="pill">TIPS CUTI</span></div><div class="num">04</div><div class="body"><div class="bar"></div><p class="main">Kalau bancuh teh sekali, cuba buat <span class="y">kurang manis</span> dari biasa.</p></div><div class="foot"><span>@coachnas.pharmacist</span><span class="swipe">SWIPE →</span></div></div><script>
+function fit(sel,maxH,min){const e=document.querySelector(sel);if(!e)return;let s=parseFloat(getComputedStyle(e).fontSize);
+while(e.offsetHeight>maxH&&s>min){s-=2;e.style.fontSize=s+'px';}}
+document.fonts.ready.then(()=>{fit('h1',430,60);fit('p.main',620,48);document.body.dataset.ready=1;});
+</script></body></html>
