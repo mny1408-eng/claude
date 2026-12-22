@@ -81,10 +81,17 @@ def cut(proj: Path, cfg: dict) -> float:
                    f"[s{i}{j}a][s{i}{j}c]overlay={bx}:{by},")
         fc += (f"[{i}:v]{bl}{cr}fps=30,scale={W}:{H}:force_original_aspect_ratio=increase,crop={W}:{H},{zp}setsar=1,format=yuv420p,"
                f"trim=duration={s['dur']:.3f},setpts=PTS-STARTPTS[v{i}];")
+        if cfg.get("keep_audio"):  # keep the clip's own sound (e.g. Flow ambient audio)
+            fc += (f"[{i}:a]atrim=duration={s['dur']:.3f},asetpts=PTS-STARTPTS,aresample=48000,"
+                   f"aformat=channel_layouts=stereo,afade=t=in:d=0.03,afade=t=out:st={max(0, s['dur'] - 0.05):.3f}:d=0.05[a{i}];")
         t += s["dur"]
-    fc += "".join(f"[v{i}]" for i in range(len(cfg["segments"]))) + f"concat=n={len(cfg['segments'])}:v=1:a=0[v]"
+    n = len(cfg["segments"])
+    if cfg.get("keep_audio"):
+        fc += "".join(f"[v{i}][a{i}]" for i in range(n)) + f"concat=n={n}:v=1:a=1[v][a]"
+    else:
+        fc += "".join(f"[v{i}]" for i in range(n)) + f"concat=n={n}:v=1:a=0[v]"
     (proj / "work").mkdir(exist_ok=True)
-    subprocess.run(["ffmpeg", "-y", "-loglevel", "error", *ins, "-filter_complex", fc, "-map", "[v]", "-c:v", "libx264", "-crf", "16",
+    subprocess.run(["ffmpeg", "-y", "-loglevel", "error", *ins, "-filter_complex", fc, "-map", "[v]", *(["-map", "[a]", "-c:a", "aac", "-b:a", "192k"] if cfg.get("keep_audio") else []), "-c:v", "libx264", "-crf", "16",
                     "-preset", "medium", "-g", "30", "-movflags", "+faststart", str(proj / "work" / "montage.mp4")], check=True)
     return t
 
@@ -124,7 +131,7 @@ def main(proj: Path) -> None:
 <html><head><meta charset="UTF-8" /><meta name="viewport" content="width=1080, height=1920" />
 <script src="assets/gsap.min.js"></script><style>{CSS + {"bold": BOLD_CSS, "bold_ig": BOLD_IG_CSS}.get(cfg.get("style"), "") + (f".hook .h1{{font-size:{cfg['hook_size']}px}}" if cfg.get("hook_size") else "")}</style></head><body>
 <div id="root" data-composition-id="main" data-start="0" data-duration="{end:.3f}" data-width="1080" data-height="1920">
-<video id="vid" class="clip" src="assets/montage.mp4" data-start="0" data-duration="{end:.3f}" data-track-index="0" muted playsinline></video>
+<video id="vid" class="clip" src="assets/montage.mp4" data-start="0" data-duration="{end:.3f}" data-track-index="0" {"data-has-audio='true' data-volume='1' " if cfg.get("keep_audio") else "muted "}playsinline></video>
 <div class="shade"></div>
 {chr(10).join(html)}
 <div class="handle">@coachnas.pharmacist</div>
