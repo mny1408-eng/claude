@@ -1,11 +1,17 @@
 {
   "permissions": {
     "allow": [
-      "mcp__Notion__notion-fetch",
-      "mcp__Notion__notion-search",
-      "mcp__Notion__notion-get-context",
-      "mcp__Notion__notion-query-data-sources",
-      "mcp__Notion__notion-update-page",
+      "mcp__Canva",
+      "mcp__Metricool_Social_Media_Management",
+      "mcp__Notion",
+      "Bash(git fetch:*)",
+      "Bash(git checkout:*)",
+      "Bash(git status:*)",
+      "Bash(git log:*)",
+      "Bash(git add:*)",
+      "Bash(git commit:*)",
+      "Bash(git push:*)",
+      "Bash(npm install:*)",
       "mcp__Google_Drive__search_files",
       "mcp__Google_Drive__get_file_metadata",
       "mcp__Google_Drive__read_file_content",
