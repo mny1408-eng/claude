@@ -11,7 +11,21 @@
       "Bash(git add:*)",
       "Bash(git commit:*)",
       "Bash(git push:*)",
-      "Bash(npm install:*)"
+      "Bash(npm install:*)",
+      "mcp__Google_Drive__search_files",
+      "mcp__Google_Drive__get_file_metadata",
+      "mcp__Google_Drive__read_file_content",
+      "mcp__Google_Drive__download_file_content",
+      "Bash(npx --prefix /home/user/hf hyperframes render:*)",
+      "Bash(source /home/user/hf/env.sh:*)",
+      "Bash(ffmpeg:*)",
+      "Bash(ffprobe:*)",
+      "Bash(python3 reelkit/broll_story.py:*)",
+      "Bash(python3 reelkit/hf_reel.py:*)",
+      "Bash(python3 reelkit/cut.py:*)",
+      "Bash(python3 reelkit/cold_open.py:*)",
+      "Bash(python3 reelkit/transcribe.py:*)",
+      "Bash(python3 reelkit/send_copy.py:*)"
     ]
   }
 }
