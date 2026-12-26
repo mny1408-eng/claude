@@ -1,0 +1,28 @@
+{
+ "week": "2026-12-28-preview",
+ "carousels": [
+  {
+   "slug": "1-isnin-2130",
+   "pill": "AZAM 2027",
+   "kick": "Nasihat sendiri",
+   "h1": "Tahu dah. *Tinggal buat.*",
+   "slides": [
+    {
+     "text": "Pilih *satu nasihat* yang awak selalu bagi kat orang lain. Contoh: minum air kosong.",
+     "src": null
+    },
+    {
+     "text": "Letak dia pada *masa yang dah ada* dalam hari awak. Contoh: balik kerja, terus isi botol air.",
+     "src": null
+    },
+    {
+     "text": "Ulang yang satu tu dulu sampai *jadi biasa*. Lepas tu baru tambah benda lain.",
+     "src": null
+    }
+   ],
+   "cta": "*Save* untuk minggu pertama 2027.",
+   "btn": "🔖 Simpan post ni",
+   "img": "IMG_1874"
+  }
+ ]
+}
