@@ -1,0 +1,122 @@
+{
+ "week": "2026-12-28-rabu-ahad",
+ "carousels": [
+  {
+   "slug": "3-rabu-2130",
+   "img": "IMG_1647",
+   "pill": "AZAM 2027",
+   "kick": "Satu habit dulu",
+   "h1": "Habit pertama 2027, *pilih macam mana?*",
+   "slides": [
+    {
+     "text": "Ambil yang *paling senang diulang*. Minggu kerja paling sibuk pun, awak rasa masih boleh buat.",
+     "src": null
+    },
+    {
+     "text": "Bagi dia *masa tetap*. Contoh: malam yang awak masak kat rumah, lauk lebih terus masuk bekas.",
+     "src": null
+    },
+    {
+     "text": "Bagi dia *tempat tetap*. Bekas tu duduk kat rak peti ais yang sama, pagi esok tinggal capai.",
+     "src": null
+    }
+   ],
+   "cta": "*Save* sebelum tulis azam.",
+   "btn": "🔖 Simpan post ni"
+  },
+  {
+   "slug": "4-khamis-2130",
+   "img": "IMG_1678",
+   "pill": "21-DAY CHALLENGE",
+   "kick": "Apa ada dalam program",
+   "h1": "21 hari tu, *buat apa je?*",
+   "slides": [
+    {
+     "text": "Awak dapat *plan makan dan plan senaman* yang disusun ikut jadual kerja awak.",
+     "src": null
+    },
+    {
+     "text": "Setiap hari, *snap gambar lunch* dan hantar dalam group. Dari situ saya boleh tengok dan bagi respon.",
+     "src": null
+    },
+    {
+     "text": "Setiap minggu kita *check-in*. Ada soalan sebelum tu? *Tanya je bila-bila.*",
+     "src": null
+    }
+   ],
+   "cta": "Nak join? *Tekan link kat bio.*",
+   "btn": "👉 Link kat bio",
+   "disc": "Result berbeza ikut individu."
+  },
+  {
+   "slug": "5-jumaat-2130",
+   "img": "IMG_1652",
+   "pill": "INFO AKTIF",
+   "kick": "Azam nak lebih aktif?",
+   "h1": "*150 minit* seminggu, boleh pecah-pecah",
+   "slides": [
+    {
+     "text": "Panduan WHO untuk dewasa: *150 hingga 300 minit* seminggu aktiviti sederhana. Contohnya jalan laju.",
+     "src": "WHO Guidelines on Physical Activity 2020"
+    },
+    {
+     "text": "Tak payah habiskan sekali. Contoh: *30 minit, 5 hari*. Nak pecah lagi kecil pun boleh.",
+     "src": "WHO Guidelines on Physical Activity 2020"
+    },
+    {
+     "text": "Minggu ni sempat 10 minit je? *Sikit pun lebih baik dari takde.* Tambah pelan-pelan.",
+     "src": "WHO Guidelines on Physical Activity 2020"
+    }
+   ],
+   "cta": "*Save* untuk plan minggu depan.",
+   "btn": "🔖 Simpan post ni"
+  },
+  {
+   "slug": "7-sabtu-2130",
+   "img": "IMG_1876",
+   "pill": "21-DAY CHALLENGE",
+   "kick": "Konsultasi percuma",
+   "h1": "Tak pasti nak mula? *Sembang dulu*",
+   "slides": [
+    {
+     "text": "Sesi ni *percuma*. Saya dengar dulu rutin awak, jadual kerja dan cara makan sekarang.",
+     "src": null
+    },
+    {
+     "text": "Lepas dengar, baru saya *cadang apa yang sesuai* dengan keadaan awak.",
+     "src": null
+    },
+    {
+     "text": "Rasa belum sesuai? Takpe. Sekurang-kurangnya awak dah *tahu nak mula kat mana*.",
+     "src": null
+    }
+   ],
+   "cta": "Nak join? *Tekan link kat bio.*",
+   "btn": "👉 Link kat bio",
+   "disc": "Result berbeza ikut individu."
+  },
+  {
+   "slug": "9-ahad-2130",
+   "img": "IMG_1649",
+   "pill": "TIPS AHAD",
+   "kick": "Esok Isnin pertama 2027",
+   "h1": "Malam ni siapkan *3 benda*",
+   "slides": [
+    {
+     "text": "*Botol air.* Isi penuh, letak sebelah beg kerja.",
+     "src": null
+    },
+    {
+     "text": "*Lunch esok.* Ada lauk lebih, masuk bekas dan simpan dalam peti. Takde? Pilih siap-siap nak tapau kat mana.",
+     "src": null
+    },
+    {
+     "text": "*Kasut jalan.* Letak dekat pintu, senang nak capai lepas balik kerja.",
+     "src": null
+    }
+   ],
+   "cta": "*Save* untuk setiap malam Ahad.",
+   "btn": "🔖 Simpan post ni"
+  }
+ ]
+}
