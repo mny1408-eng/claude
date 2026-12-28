@@ -30,6 +30,7 @@ export type KalendarProps = {
   title: string;
   team: string;
   programme: string;
+  squad?: string; // e.g. Team Fitvengers, shown first in the header line
   hashtags?: string[];
   hashtag?: string; // older schedules
   logos?: string[]; // paths under public/, e.g. brand/kfoc-logo.png
@@ -196,7 +197,7 @@ export const Kalendar: React.FC<KalendarProps> = (p) => {
         <div style={{ display: "flex", alignItems: "center", gap: 12 }}>
           <div style={{ width: 10, height: 10, borderRadius: 5, background: K.accent }} />
           <div style={{ fontSize: 20, fontWeight: 700, letterSpacing: 3, color: K.accent }}>
-            {p.team.toUpperCase()} · {p.programme.toUpperCase()}
+            {[p.squad, p.team, p.programme].filter(Boolean).join(" · ").toUpperCase()}
           </div>
         </div>
         <div style={{ fontSize: 58, fontWeight: 800, lineHeight: 1.1, marginTop: 10, letterSpacing: -0.5 }}>{p.title}</div>

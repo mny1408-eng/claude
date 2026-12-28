@@ -162,6 +162,7 @@ export function schedule(y, m) {
     title: `KALENDAR TOPIK ${BULAN[m - 1].toUpperCase()} ${y}`,
     team: config.team,
     programme: config.programme,
+    ...(config.squad && { squad: config.squad }),
     hashtags: config.hashtags ?? [config.hashtag],
     // Logos under public/; a missing file is left out (with a warning).
     logos: (config.logos ?? []).filter((l) => fs.existsSync(path.join(ROOT, "public", l))),
@@ -180,7 +181,7 @@ const short = (date) => {
 export function whatsapp(s, { coachee = false } = {}) {
   const line = (e) => `${HARI[e.dow]} ${short(e.date)}`;
   const coach = (e) => (coachee ? "" : e.coach === "Semua Coach" ? " · Semua Coach" : ` · Coach ${e.coach}`);
-  const out = [`*${s.title}*`, `_${s.programme} · ${s.team}_`, ""];
+  const out = [`*${s.title}*`, `_${[s.squad, s.team, s.programme].filter(Boolean).join(" · ")}_`, ""];
   out.push("*BRIEFING*");
   for (const e of s.entries.filter((e) => e.kind === "briefing")) out.push(`${line(e)} · ${e.topic}${coach(e)}`);
   out.push("", "*DAY 1 – 21*");
