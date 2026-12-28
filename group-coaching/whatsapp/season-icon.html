@@ -9,12 +9,19 @@
 @font-face{font-family:P;src:url(../../public/fonts/Poppins-700Italic.woff2);font-weight:700;font-style:italic}
 @font-face{font-family:P;src:url(../../public/fonts/Poppins-800Italic.woff2);font-weight:800;font-style:italic}
 html,body{margin:0;width:1080px;height:1080px;font-family:P,sans-serif}
-.wrap{position:relative;width:1080px;height:1080px;overflow:hidden;
-  background:radial-gradient(circle at 50% 50%,#2a2a2a 0,#161616 70%,#0d0d0d 100%)}
+/* Themes (?theme=...): background of the outer band, ring colour, curved-text colour */
+:root{--bg:radial-gradient(circle at 50% 50%,#2a2a2a 0,#161616 70%,#0d0d0d 100%);--ring:#C9A24A;--text:#E6C77A;--gap:#161616}
+.t-red{--bg:radial-gradient(circle at 50% 35%,#F0323B 0,#C8141D 55%,#7E0A10 100%);--ring:#FFD36B;--text:#FFF1C9;--gap:#8E0B12}
+.t-sport{--bg:radial-gradient(circle at 50% 110%,rgba(227,14,27,.55) 0,rgba(227,14,27,0) 55%),
+  radial-gradient(circle at 50% -10%,rgba(255,213,0,.35) 0,rgba(255,213,0,0) 50%),
+  repeating-linear-gradient(-62deg,#101010 0 22px,#1d1d1d 22px 44px);--ring:#FFD500;--text:#FFFFFF;--gap:#101010}
+.t-green{--bg:radial-gradient(circle at 50% 40%,#22664D 0,#14402F 60%,#0A2219 100%);--ring:#D9B865;--text:#F1DC9C;--gap:#0F3325}
+.t-gold{--bg:radial-gradient(circle at 50% 30%,#F4DD9A 0,#D6B15A 55%,#9C7A2C 100%);--ring:#141414;--text:#141414;--gap:#9C7A2C}
+.wrap{position:relative;width:1080px;height:1080px;overflow:hidden;background:var(--bg)}
 svg.band{position:absolute;inset:0}
 .disc{position:absolute;left:50%;top:50%;width:840px;height:840px;margin:-420px 0 0 -420px;border-radius:50%;
   background:radial-gradient(circle at 50% 40%,#ffffff 0,#ffffff 60%,#F6F0E3 100%);
-  box-shadow:0 0 0 10px #C9A24A,0 0 0 16px #161616,0 0 0 20px #8C7034}
+  box-shadow:0 0 0 10px var(--ring),0 0 0 16px var(--gap),0 0 0 20px var(--ring)}
 .logos{position:absolute;top:118px;left:0;right:0;display:flex;align-items:center;justify-content:center;gap:26px}
 .kfoc{height:330px}
 .wdt{width:330px}
@@ -30,17 +37,17 @@ svg.band{position:absolute;inset:0}
     <path id="top" d="M 80 540 A 460 460 0 0 1 1000 540"/>
     <path id="bot" d="M 52 540 A 488 488 0 0 0 1028 540"/>
   </defs>
-  <circle cx="540" cy="540" r="514" fill="none" stroke="#C9A24A" stroke-width="6"/>
+  <circle cx="540" cy="540" r="514" fill="none" stroke="var(--ring)" stroke-width="6"/>
   <!-- WDT colours as thin rings just outside the white disc -->
   <circle cx="540" cy="540" r="450" fill="none" stroke="#E30E1B" stroke-width="6"/>
   <circle cx="540" cy="540" r="443" fill="none" stroke="#FFD500" stroke-width="6"/>
-  <text font-family="P" font-weight="800" font-style="italic" font-size="40" letter-spacing="7" fill="#E6C77A">
+  <text font-family="P" font-weight="800" font-style="italic" font-size="40" letter-spacing="7" fill="var(--text)">
     <textPath href="#top" startOffset="50%" text-anchor="middle">KURUS FIT ONLINE COACHING</textPath>
   </text>
-  <text font-family="P" font-weight="800" font-style="italic" font-size="40" letter-spacing="7" fill="#E6C77A">
+  <text font-family="P" font-weight="800" font-style="italic" font-size="40" letter-spacing="7" fill="var(--text)">
     <textPath href="#bot" startOffset="50%" text-anchor="middle">#WEDOTRANSFORMATIONS</textPath>
   </text>
-  <g fill="#E6C77A"><circle cx="58" cy="540" r="9"/><circle cx="1022" cy="540" r="9"/></g>
+  <g fill="var(--text)"><circle cx="58" cy="540" r="9"/><circle cx="1022" cy="540" r="9"/></g>
 </svg>
 <div class="disc">
   <div class="logos">
@@ -51,5 +58,9 @@ svg.band{position:absolute;inset:0}
   <div class="season"><div class="label"><span>SEASON</span></div><div class="num" id="n">135</div></div>
 </div>
 </div>
-<script>const n=new URLSearchParams(location.search).get("season");if(n)document.getElementById("n").textContent=n;</script>
+<script>
+const q=new URLSearchParams(location.search);
+if(q.get("season"))document.getElementById("n").textContent=q.get("season");
+if(q.get("theme"))document.querySelector(".wrap").classList.add("t-"+q.get("theme")); // red | sport | green | gold (default: black)
+</script>
 </body></html>
