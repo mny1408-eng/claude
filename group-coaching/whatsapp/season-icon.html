@@ -6,6 +6,8 @@
 @font-face{font-family:P;src:url(../../public/fonts/Poppins-600.woff2);font-weight:600}
 @font-face{font-family:P;src:url(../../public/fonts/Poppins-700.woff2);font-weight:700}
 @font-face{font-family:P;src:url(../../public/fonts/Poppins-800.woff2);font-weight:800}
+@font-face{font-family:P;src:url(../../public/fonts/Poppins-700Italic.woff2);font-weight:700;font-style:italic}
+@font-face{font-family:P;src:url(../../public/fonts/Poppins-800Italic.woff2);font-weight:800;font-style:italic}
 html,body{margin:0;width:1080px;height:1080px;font-family:P,sans-serif}
 .wrap{position:relative;width:1080px;height:1080px;overflow:hidden;
   background:radial-gradient(circle at 50% 50%,#2a2a2a 0,#161616 70%,#0d0d0d 100%)}
@@ -18,9 +20,10 @@ svg.band{position:absolute;inset:0}
 .wdt{width:330px}
 .x{font-weight:600;font-size:70px;color:#9A9A9A;line-height:1}
 .season{position:absolute;top:468px;left:0;right:0;text-align:center}
-.label{display:inline-block;font-weight:700;font-size:38px;letter-spacing:16px;padding:6px 10px 6px 26px;
-  color:#fff;background:#141414;border-radius:8px}
-.num{font-weight:800;font-size:250px;line-height:.92;color:#D7141F;letter-spacing:-6px;margin-top:6px}
+.label{display:inline-block;font-weight:800;font-style:italic;font-size:40px;letter-spacing:14px;padding:6px 30px 6px 40px;
+  color:#fff;background:#141414;border-radius:6px;transform:skewX(-14deg)}
+.label span{display:inline-block;transform:skewX(14deg)}
+.num{font-weight:800;font-style:italic;font-size:250px;line-height:.92;color:#D7141F;letter-spacing:-8px;margin-top:6px;padding-right:20px}
 </style></head><body><div class="wrap">
 <svg class="band" viewBox="0 0 1080 1080">
   <defs>
@@ -31,10 +34,10 @@ svg.band{position:absolute;inset:0}
   <!-- WDT colours as thin rings just outside the white disc -->
   <circle cx="540" cy="540" r="450" fill="none" stroke="#E30E1B" stroke-width="6"/>
   <circle cx="540" cy="540" r="443" fill="none" stroke="#FFD500" stroke-width="6"/>
-  <text font-family="P" font-weight="700" font-size="40" letter-spacing="7" fill="#E6C77A">
+  <text font-family="P" font-weight="800" font-style="italic" font-size="40" letter-spacing="7" fill="#E6C77A">
     <textPath href="#top" startOffset="50%" text-anchor="middle">KURUS FIT ONLINE COACHING</textPath>
   </text>
-  <text font-family="P" font-weight="700" font-size="40" letter-spacing="7" fill="#E6C77A">
+  <text font-family="P" font-weight="800" font-style="italic" font-size="40" letter-spacing="7" fill="#E6C77A">
     <textPath href="#bot" startOffset="50%" text-anchor="middle">#WEDOTRANSFORMATIONS</textPath>
   </text>
   <g fill="#E6C77A"><circle cx="58" cy="540" r="9"/><circle cx="1022" cy="540" r="9"/></g>
@@ -45,7 +48,7 @@ svg.band{position:absolute;inset:0}
     <div class="x">×</div>
     <img class="wdt" src="../../public/brand/wdt-logo.png">
   </div>
-  <div class="season"><div class="label">SEASON</div><div class="num" id="n">135</div></div>
+  <div class="season"><div class="label"><span>SEASON</span></div><div class="num" id="n">135</div></div>
 </div>
 </div>
 <script>const n=new URLSearchParams(location.search).get("season");if(n)document.getElementById("n").textContent=n;</script>
