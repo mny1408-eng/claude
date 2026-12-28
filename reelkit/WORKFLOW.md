@@ -30,3 +30,5 @@ Standing rules for every video made with reelkit:
    - Check every screenshot with `python3 reelkit/safezone.py <frame.jpg>` (red = UI zones, green = safe box) and send that overlay with rule 1 screenshots.
 
 - Reserved B-roll: IMG_1420 (spilled drink at home, 12 Dec) is kept for a future reel on fathers looking after active small children. Do not use it elsewhere (Coach Nas, 13 Dec 2026).
+
+- **One render for IG and TikTok (Coach Nas, 28 Dec 2026):** render the IG version only and post the same file on TikTok. No separate TikTok (bold black/yellow) design unless he asks.
