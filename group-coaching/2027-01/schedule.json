@@ -28,7 +28,7 @@
       "colour": "#E8730C"
     },
     {
-      "name": "Nasri",
+      "name": "Nas",
       "colour": "#2160D8"
     }
   ],
@@ -68,7 +68,7 @@
       "kind": "topic",
       "day": 1,
       "topic": "The Power of 21 Days",
-      "coach": "Nasri",
+      "coach": "Nas",
       "bell": false
     },
     {
@@ -117,7 +117,7 @@
       "kind": "topic",
       "day": 7,
       "topic": "Healthy Breakfast",
-      "coach": "Nasri",
+      "coach": "Nas",
       "bell": false
     },
     {
@@ -166,7 +166,7 @@
       "kind": "topic",
       "day": 13,
       "topic": "Kepentingan Fiber",
-      "coach": "Nasri",
+      "coach": "Nas",
       "bell": false
     },
     {
@@ -223,7 +223,7 @@
       "kind": "topic",
       "day": 20,
       "topic": "Macro & Micro",
-      "coach": "Nasri",
+      "coach": "Nas",
       "bell": false
     },
     {
@@ -254,7 +254,7 @@
       "dow": 4,
       "kind": "wrapup",
       "topic": "Ambassador Program + Treat Meal",
-      "coach": "Nasri"
+      "coach": "Nas"
     },
     {
       "date": "2027-02-01",

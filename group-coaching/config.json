@@ -15,11 +15,11 @@
     { "name": "Nieda", "colour": "#7E3FC1" },
     { "name": "Husna", "colour": "#E0408F" },
     { "name": "Zul", "colour": "#E8730C" },
-    { "name": "Nasri", "colour": "#2160D8" }
+    { "name": "Nas", "colour": "#2160D8" }
   ],
 
   "leave": {
-    "Nasri": [["2026-12-02", "2026-12-06"]]
+    "Nas": [["2026-12-02", "2026-12-06"]]
   },
 
   "briefing": [

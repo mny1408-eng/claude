@@ -27,7 +27,7 @@ Every 21-day run has exactly 15 weekdays, so 14 topic slots after the reminder-o
 **Coach rotation**
 - Round-robin over the coaches in `coaches`, continuing from last month (`rotationAnchor` = month and coach it started from). No coach is ever on two content days in a row.
 - Optional: with 4+ coaches marked `"main": true`, Briefing 1–3 + Day 1 go to the main coaches, one each, shifting by one every month.
-- Current team (from Jan 2027): Nieda, Husna, Zul, Nasri, so about 5 slots each a month. (Dec 2026: Husna, Nieda, Nasri. Nov 2026: Nieda, Nasri, Mimi.)
+- Current team (from Jan 2027): Nieda, Husna, Zul, Nas, so about 5 slots each a month. (Dec 2026: Husna, Nieda, Nasri. Nov 2026: Nieda, Nasri, Mimi.)
 
 ## Changing things
 Edit `config.json` only:
@@ -35,7 +35,7 @@ Edit `config.json` only:
 - **Coaches / colours**: `coaches` (`"main": true` = main coach). Adding or removing a coach changes the rotation from the anchor month on; when you do, set `rotationAnchor` to the current month and who should start.
 - **Dates**: `briefingStartDay`, `day1`, `runDays`.
 - **Logos / hashtags**: `logos` = images under `public/` (now `brand/wdt-logo.png` + `brand/kfoc-logo.png`, transparent PNG), shown top-right in that order. `hashtags` = footer line and end of the WhatsApp text.
-- **Leave / travel**: `leave`, e.g. `"Nasri": [["2026-12-02", "2026-12-06"]]`. A slot that falls on those dates is swapped with the nearest coach who is free on both dates, without creating two content days in a row. Each swap is listed under "CHECK BEFORE POSTING".
+- **Leave / travel**: `leave`, e.g. `"Nas": [["2026-12-02", "2026-12-06"]]`. A slot that falls on those dates is swapped with the nearest coach who is free on both dates, without creating two content days in a row. Each swap is listed under "CHECK BEFORE POSTING".
 
 ## Run locally
 ```
