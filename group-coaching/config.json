@@ -15,7 +15,8 @@
     { "name": "Nieda", "colour": "#7E3FC1" },
     { "name": "Husna", "colour": "#E0408F" },
     { "name": "Zul", "colour": "#E8730C" },
-    { "name": "Nas", "colour": "#2160D8" }
+    { "name": "Nas", "colour": "#2160D8" },
+    { "name": "Normy", "colour": "#0B9AA6" }
   ],
 
   "leave": {

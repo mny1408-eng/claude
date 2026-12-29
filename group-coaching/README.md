@@ -27,7 +27,7 @@ Every 21-day run has exactly 15 weekdays, so 14 topic slots after the reminder-o
 **Coach rotation**
 - Round-robin over the coaches in `coaches`, continuing from last month (`rotationAnchor` = month and coach it started from). No coach is ever on two content days in a row.
 - Optional: with 4+ coaches marked `"main": true`, Briefing 1–3 + Day 1 go to the main coaches, one each, shifting by one every month.
-- Current team (from Jan 2027): Nieda, Husna, Zul, Nas, so about 5 slots each a month. (Dec 2026: Husna, Nieda, Nasri. Nov 2026: Nieda, Nasri, Mimi.)
+- Current team (from Jan 2027): Nieda, Husna, Zul, Nas, Normy, so 4 slots each a month. (Dec 2026: Husna, Nieda, Nasri. Nov 2026: Nieda, Nasri, Mimi.)
 
 ## Changing things
 Edit `config.json` only:
